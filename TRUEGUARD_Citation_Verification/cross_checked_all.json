@@ -1,0 +1,2118 @@
+[
+  {
+    "index": 1,
+    "key": "review35",
+    "original_bib": {
+      "title": "Survey of Hallucination in Natural Language Generation",
+      "author": "Z. Ji and N. Lee and R. Frieske and T. Yu and D. Su and Y. Xu and P. Fung",
+      "journal": "ACM Comput. Surv.",
+      "volume": "55",
+      "number": "12",
+      "pages": "1--38",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 1,
+      "key": "review35",
+      "original_title": "Survey of Hallucination in Natural Language Generation",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&q=Survey+of+Hallucination+in+Natural+Language+Generation",
+      "matched_title": "Survey of hallucination in natural language generation",
+      "matched_meta": "Z Ji, N Lee, R Frieske, T Yu, D Su, Y Xu, E Ishii, YJ Bang, A Madotto, P Fung - ACM computing surveys, 2023 - dl.acm.org",
+      "publisher_url": "https://dl.acm.org/doi/abs/10.1145/3571730",
+      "bibtex_raw": "@article{ji2023survey,\n  title={Survey of hallucination in natural language generation},\n  author={Ji, Ziwei and Lee, Nayeon and Frieske, Rita and Yu, Tiezheng and Su, Dan and Xu, Yan and Ishii, Etsuko and Bang, Ye Jin and Madotto, Andrea and Fung, Pascale},\n  journal={ACM computing surveys},\n  volume={55},\n  number={12},\n  pages={1--38},\n  year={2023},\n  publisher={ACM, New York, NY}\n}",
+      "screenshots": [
+        "reference_001_search.png",
+        "reference_001_cite_popup.png",
+        "reference_001_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Survey of Hallucination in Natural Language Generation",
+      "authors": [
+        "Ji, Ziwei",
+        "Lee, Nayeon",
+        "Frieske, Rita",
+        "Yu, Tiezheng",
+        "Su, Dan",
+        "Xu, Yan",
+        "Ishii, Etsuko",
+        "Bang, Ye Jin",
+        "Madotto, Andrea",
+        "Fung, Pascale"
+      ],
+      "year": "2023",
+      "venue": "ACM Computing Surveys",
+      "doi": "10.1145/3571730",
+      "url": "https://doi.org/10.1145/3571730",
+      "volume": "55",
+      "issue": "12",
+      "page": "1-38"
+    },
+    "arxiv": null,
+    "contexts": [
+      "These large language models (LLMs) are applied today in various applications such as question answering, summarization, dialogue, and decision support. Though their writing is often well organized and well written, these models make frequent mistakes, such as hallucinating in the sense that their ou",
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 2,
+    "key": "review18",
+    "original_bib": {
+      "title": "Large Language Models Hallucination: A Comprehensive Survey",
+      "author": "A. Alansari and H. Luqman",
+      "journal": "arXiv preprint arXiv:2407.01234",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 2,
+      "key": "review18",
+      "original_title": "Large Language Models Hallucination: A Comprehensive Survey",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Large+Language+Models+Hallucination%3A+A+Comprehensive+Survey&btnG=",
+      "matched_title": "Large language models hallucination: A comprehensive survey",
+      "matched_meta": "A Alansari, H Luqman - Computer Science Review, 2026 - Elsevier",
+      "publisher_url": "https://www.sciencedirect.com/science/article/pii/S157401372600078X",
+      "bibtex_raw": "@article{alansari2026large,\n  title={Large language models hallucination: A comprehensive survey},\n  author={Alansari, Aisha and Luqman, Hamzah},\n  journal={Computer Science Review},\n  volume={61},\n  pages={100970},\n  year={2026},\n  publisher={Elsevier}\n}",
+      "screenshots": [
+        "reference_002_search.png",
+        "reference_002_cite_popup.png",
+        "reference_002_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Large language models hallucination: A comprehensive survey",
+      "authors": [
+        "Alansari, Aisha",
+        "Luqman, Hamzah"
+      ],
+      "year": "2026",
+      "venue": "Computer Science Review",
+      "doi": "10.1016/j.cosrev.2026.100970",
+      "url": "https://doi.org/10.1016/j.cosrev.2026.100970",
+      "volume": "61",
+      "issue": "",
+      "page": "100970"
+    },
+    "arxiv": {
+      "error": "The read operation timed out"
+    },
+    "contexts": [
+      "These large language models (LLMs) are applied today in various applications such as question answering, summarization, dialogue, and decision support. Though their writing is often well organized and well written, these models make frequent mistakes, such as hallucinating in the sense that their ou",
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 3,
+    "key": "review19",
+    "original_bib": {
+      "title": "Why Would You Suggest That? Human Trust in Language Model Responses",
+      "author": "M. Sharma and H. C. Siu and R. Paleja and J. D. Pe{\\~n}a",
+      "journal": "arXiv preprint arXiv:2406.02018",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 3,
+      "key": "review19",
+      "original_title": "Why Would You Suggest That? Human Trust in Language Model Responses",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Why+Would+You+Suggest+That%3F+Human+Trust+in+Language+Model+Responses&btnG=",
+      "matched_title": "Why would you suggest that? human trust in language model responses",
+      "matched_meta": "M Sharma, HC Siu, R Paleja, JD Peña - arXiv preprint arXiv:2406.02018, 2024 - arxiv.org",
+      "publisher_url": "https://arxiv.org/abs/2406.02018",
+      "bibtex_raw": "@article{sharma2024would,\n  title={Why would you suggest that? human trust in language model responses},\n  author={Sharma, Manasi and Siu, Ho Chit and Paleja, Rohan and Pe{\\~n}a, Jaime D},\n  journal={arXiv preprint arXiv:2406.02018},\n  year={2024}\n}",
+      "screenshots": [
+        "reference_003_search.png",
+        "reference_003_cite_popup.png",
+        "reference_003_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": {
+      "source": "arXiv",
+      "title": "Why Would You Suggest That? Human Trust in Language Model Responses",
+      "authors": [
+        "Manasi Sharma",
+        "Ho Chit Siu",
+        "Rohan Paleja",
+        "Jaime D. Peña"
+      ],
+      "year": "2024",
+      "venue": "arXiv preprint arXiv:2406.02018",
+      "doi": "10.48550/arXiv.2406.02018",
+      "url": "https://arxiv.org/abs/2406.02018"
+    },
+    "contexts": [
+      "These large language models (LLMs) are applied today in various applications such as question answering, summarization, dialogue, and decision support. Though their writing is often well organized and well written, these models make frequent mistakes, such as hallucinating in the sense that their ou",
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 4,
+    "key": "review03",
+    "original_bib": {
+      "title": "{TrustLLM}: Trustworthiness in Large Language Models",
+      "author": "Y. Huang and L. Sun and H. Wang and S. Wu and Q. Zhang and Y. Li and Y. Zhao",
+      "journal": "arXiv preprint arXiv:2401.05561",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 4,
+      "key": "review03",
+      "original_title": "TrustLLM: Trustworthiness in Large Language Models",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=TrustLLM%3A+Trustworthiness+in+Large+Language+Models&btnG=",
+      "matched_title": "Trustllm: Trustworthiness in large language models",
+      "matched_meta": "Y Huang, J Vanschoren - … of the 41st International Conference on …, 2024 - research.tue.nl",
+      "publisher_url": "https://research.tue.nl/p/en/research-outputs/trustllm-trustworthiness-in-large-language-models",
+      "bibtex_raw": "@inproceedings{huang2024trustllm,\n  title={Trustllm: Trustworthiness in large language models},\n  author={Huang, Yue and Vanschoren, J},\n  booktitle={Proceedings of the 41st International Conference on Machine Learning},\n  pages={20166--20270},\n  year={2024},\n  organization={PMLR}\n}",
+      "screenshots": [
+        "reference_004_search.png",
+        "reference_004_cite_popup.png",
+        "reference_004_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Trustworthiness Evaluation of Large Language Models",
+      "authors": [
+        "Chen, Pin-Yu",
+        "Liu, Sijia"
+      ],
+      "year": "2025",
+      "venue": "Introduction to Foundation Models",
+      "doi": "10.1007/978-3-031-76770-8_12",
+      "url": "https://doi.org/10.1007/978-3-031-76770-8_12",
+      "volume": "",
+      "issue": "",
+      "page": "149-166"
+    },
+    "arxiv": {
+      "source": "arXiv",
+      "title": "TrustLLM: Trustworthiness in Large Language Models",
+      "authors": [
+        "Yue Huang",
+        "Lichao Sun",
+        "Haoran Wang",
+        "Siyuan Wu",
+        "Qihui Zhang",
+        "Yuan Li",
+        "Chujie Gao",
+        "Yixin Huang",
+        "Wenhan Lyu",
+        "Yixuan Zhang",
+        "Xiner Li",
+        "Zhengliang Liu",
+        "Yixin Liu",
+        "Yijue Wang",
+        "Zhikun Zhang",
+        "Bertie Vidgen",
+        "Bhavya Kailkhura",
+        "Caiming Xiong",
+        "Chaowei Xiao",
+        "Chunyuan Li",
+        "Eric Xing",
+        "Furong Huang",
+        "Hao Liu",
+        "Heng Ji",
+        "Hongyi Wang",
+        "Huan Zhang",
+        "Huaxiu Yao",
+        "Manolis Kellis",
+        "Marinka Zitnik",
+        "Meng Jiang",
+        "Mohit Bansal",
+        "James Zou",
+        "Jian Pei",
+        "Jian Liu",
+        "Jianfeng Gao",
+        "Jiawei Han",
+        "Jieyu Zhao",
+        "Jiliang Tang",
+        "Jindong Wang",
+        "Joaquin Vanschoren",
+        "John Mitchell",
+        "Kai Shu",
+        "Kaidi Xu",
+        "Kai-Wei Chang",
+        "Lifang He",
+        "Lifu Huang",
+        "Michael Backes",
+        "Neil Zhenqiang Gong",
+        "Philip S. Yu",
+        "Pin-Yu Chen",
+        "Quanquan Gu",
+        "Ran Xu",
+        "Rex Ying",
+        "Shuiwang Ji",
+        "Suman Jana",
+        "Tianlong Chen",
+        "Tianming Liu",
+        "Tianyi Zhou",
+        "William Wang",
+        "Xiang Li",
+        "Xiangliang Zhang",
+        "Xiao Wang",
+        "Xing Xie",
+        "Xun Chen",
+        "Xuyu Wang",
+        "Yan Liu",
+        "Yanfang Ye",
+        "Yinzhi Cao",
+        "Yong Chen",
+        "Yue Zhao"
+      ],
+      "year": "2024",
+      "venue": "arXiv preprint arXiv:2401.05561",
+      "doi": "10.48550/arXiv.2401.05561",
+      "url": "https://arxiv.org/abs/2401.05561"
+    },
+    "contexts": [
+      "These large language models (LLMs) are applied today in various applications such as question answering, summarization, dialogue, and decision support. Though their writing is often well organized and well written, these models make frequent mistakes, such as hallucinating in the sense that their ou",
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 5,
+    "key": "review21",
+    "original_bib": {
+      "title": "{SelfCheckGPT}: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+      "author": "P. Manakul and A. Liusie and M. Gales",
+      "booktitle": "Proc. Conf. Empir. Methods Nat. Lang. Process. (EMNLP)",
+      "pages": "9004--9017",
+      "month": "Dec.",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 5,
+      "key": "review21",
+      "original_title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=SelfCheckGPT%3A+Zero-Resource+Black-Box+Hallucination+Detection+for+Generative+Large+Language+Models&btnG=",
+      "matched_title": "Selfcheckgpt: Zero-resource black-box hallucination detection for generative large language models",
+      "matched_meta": "P Manakul, A Liusie, M Gales - Proceedings of the 2023 …, 2023 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/2023.emnlp-main.557/",
+      "bibtex_raw": "@inproceedings{manakul2023selfcheckgpt,\n  title={Selfcheckgpt: Zero-resource black-box hallucination detection for generative large language models},\n  author={Manakul, Potsawee and Liusie, Adian and Gales, Mark},\n  booktitle={Proceedings of the 2023 conference on empirical methods in natural language processing},\n  pages={9004--9017},\n  year={2023}\n}",
+      "screenshots": [
+        "reference_005_search.png",
+        "reference_005_cite_popup.png",
+        "reference_005_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+      "authors": [
+        "Manakul, Potsawee",
+        "Liusie, Adian",
+        "Gales, Mark"
+      ],
+      "year": "2023",
+      "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+      "doi": "10.18653/v1/2023.emnlp-main.557",
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.557",
+      "volume": "",
+      "issue": "",
+      "page": "9004-9017"
+    },
+    "arxiv": null,
+    "contexts": [
+      "It is especially challenging to detect incorrect answers during inference if applications are focused on using small, frozen open-weight models for privacy, memory or latency considerations. Some well-known black-box detectors, such as SelfCheckGPT \\cite{review21} and Semantic Entropy \\cite{kuhn2023",
+      "Linear hidden-state probing \\cite{review27,review28} as well as attention patterns \\cite{review09,review11} have been studied in the past. Token entropy and energy \\cite{review04,review17} have been investigated, as have multi-sample black-box consistency \\cite{review21} and retrieval-based revision",
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit",
+      "As shown in Fig.~\\ref{fig:protocol}, our evaluation uses 10 public Hugging Face benchmarks with 32,590 sequences in three tracks (exact number of sequences, splits, and exclusions are shown in Table~\\ref{tab:datasets}). Track 1 uses 5-fold GroupKFold cross-validation of 5 in-domain datasets from Hal",
+      "Track 1: Four artifact controls on CPU with the same five folds: answer length (LEN); answer text TF-IDF; shuffled label checks; pairs matched within 2 tokens. In Track 2, we compare the cosine similarity between probes within and across domains compared to a random baseline, along with length contr"
+    ]
+  },
+  {
+    "index": 6,
+    "key": "kuhn2023semantic",
+    "original_bib": {
+      "title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+      "author": "L. Kuhn and Y. Gal and S. Farquhar",
+      "booktitle": "Proc. 11th Int. Conf. Learn. Represent. (ICLR)",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 6,
+      "key": "kuhn2023semantic",
+      "original_title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Semantic+Uncertainty%3A+Linguistic+Invariances+for+Uncertainty+Estimation+in+Natural+Language+Generation&btnG=",
+      "matched_title": "Semantic uncertainty: Linguistic invariances for uncertainty estimation in natural language generation",
+      "matched_meta": "L Kuhn, Y Gal, S Farquhar - arXiv preprint arXiv:2302.09664, 2023 - arxiv.org",
+      "publisher_url": "https://arxiv.org/abs/2302.09664",
+      "bibtex_raw": "@article{kuhn2023semantic,\n  title={Semantic uncertainty: Linguistic invariances for uncertainty estimation in natural language generation},\n  author={Kuhn, Lorenz and Gal, Yarin and Farquhar, Sebastian},\n  journal={arXiv preprint arXiv:2302.09664},\n  year={2023}\n}",
+      "screenshots": [
+        "reference_006_search.png",
+        "reference_006_cite_popup.png",
+        "reference_006_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": {
+      "source": "arXiv",
+      "title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+      "authors": [
+        "Lorenz Kuhn",
+        "Yarin Gal",
+        "Sebastian Farquhar"
+      ],
+      "year": "2023",
+      "venue": "arXiv preprint arXiv:2302.09664",
+      "doi": "10.48550/arXiv.2302.09664",
+      "url": "https://arxiv.org/abs/2302.09664"
+    },
+    "contexts": [
+      "It is especially challenging to detect incorrect answers during inference if applications are focused on using small, frozen open-weight models for privacy, memory or latency considerations. Some well-known black-box detectors, such as SelfCheckGPT \\cite{review21} and Semantic Entropy \\cite{kuhn2023",
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit",
+      "Track 1: Four artifact controls on CPU with the same five folds: answer length (LEN); answer text TF-IDF; shuffled label checks; pairs matched within 2 tokens. In Track 2, we compare the cosine similarity between probes within and across domains compared to a random baseline, along with length contr"
+    ]
+  },
+  {
+    "index": 7,
+    "key": "farquhar2024detecting",
+    "original_bib": {
+      "title": "Detecting Hallucinations in Large Language Models Using Semantic Entropy",
+      "author": "S. Farquhar and J. Kossen and L. Kuhn and Y. Gal",
+      "journal": "Nature",
+      "volume": "630",
+      "pages": "625--630",
+      "month": "Jun.",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 7,
+      "key": "farquhar2024detecting",
+      "original_title": "Detecting Hallucinations in Large Language Models Using Semantic Entropy",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Detecting+Hallucinations+in+Large+Language+Models+Using+Semantic+Entropy&btnG=",
+      "matched_title": "Detecting hallucinations in large language models using semantic entropy",
+      "matched_meta": "S Farquhar, J Kossen, L Kuhn, Y Gal - Nature, 2024 - nature.com",
+      "publisher_url": "https://www.nature.com/articles/s41586-024-07421-0",
+      "bibtex_raw": "@article{farquhar2024detecting,\n  title={Detecting hallucinations in large language models using semantic entropy},\n  author={Farquhar, Sebastian and Kossen, Jannik and Kuhn, Lorenz and Gal, Yarin},\n  journal={Nature},\n  volume={630},\n  number={8017},\n  pages={625--630},\n  year={2024},\n  publisher={Nature Publishing Group UK, London}\n}",
+      "screenshots": [
+        "reference_007_search.png",
+        "reference_007_cite_popup.png",
+        "reference_007_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Detecting hallucinations in large language models using semantic entropy",
+      "authors": [
+        "Farquhar, Sebastian",
+        "Kossen, Jannik",
+        "Kuhn, Lorenz",
+        "Gal, Yarin"
+      ],
+      "year": "2024",
+      "venue": "Nature",
+      "doi": "10.1038/s41586-024-07421-0",
+      "url": "https://doi.org/10.1038/s41586-024-07421-0",
+      "volume": "630",
+      "issue": "8017",
+      "page": "625-630"
+    },
+    "arxiv": null,
+    "contexts": [
+      "It is especially challenging to detect incorrect answers during inference if applications are focused on using small, frozen open-weight models for privacy, memory or latency considerations. Some well-known black-box detectors, such as SelfCheckGPT \\cite{review21} and Semantic Entropy \\cite{kuhn2023",
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit",
+      "Track 1: Four artifact controls on CPU with the same five folds: answer length (LEN); answer text TF-IDF; shuffled label checks; pairs matched within 2 tokens. In Track 2, we compare the cosine similarity between probes within and across domains compared to a random baseline, along with length contr"
+    ]
+  },
+  {
+    "index": 8,
+    "key": "review27",
+    "original_bib": {
+      "title": "The Internal State of an {LLM} Knows When It's Lying",
+      "author": "A. Azaria and T. Mitchell",
+      "booktitle": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+      "pages": "967--976",
+      "month": "Dec.",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 8,
+      "key": "review27",
+      "original_title": "The Internal State of an LLM Knows When It's Lying",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=The+Internal+State+of+an+LLM+Knows+When+It%27s+Lying&btnG=",
+      "matched_title": "The internal state of an LLM knows when it's lying",
+      "matched_meta": "A Azaria, T Mitchell - Findings of the Association for …, 2023 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/2023.findings-emnlp.68/",
+      "bibtex_raw": "@inproceedings{azaria2023internal,\n  title={The internal state of an LLM knows when it’s lying},\n  author={Azaria, Amos and Mitchell, Tom},\n  booktitle={Findings of the Association for Computational Linguistics: EMNLP 2023},\n  pages={967--976},\n  year={2023}\n}",
+      "screenshots": [
+        "reference_008_search.png",
+        "reference_008_cite_popup.png",
+        "reference_008_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "The Internal State of an LLM Knows When It’s Lying",
+      "authors": [
+        "Azaria, Amos",
+        "Mitchell, Tom"
+      ],
+      "year": "2023",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+      "doi": "10.18653/v1/2023.findings-emnlp.68",
+      "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.68",
+      "volume": "",
+      "issue": "",
+      "page": "967-976"
+    },
+    "arxiv": null,
+    "contexts": [
+      "It is especially challenging to detect incorrect answers during inference if applications are focused on using small, frozen open-weight models for privacy, memory or latency considerations. Some well-known black-box detectors, such as SelfCheckGPT \\cite{review21} and Semantic Entropy \\cite{kuhn2023",
+      "Linear hidden-state probing \\cite{review27,review28} as well as attention patterns \\cite{review09,review11} have been studied in the past. Token entropy and energy \\cite{review04,review17} have been investigated, as have multi-sample black-box consistency \\cite{review21} and retrieval-based revision",
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie",
+      "\\cite{review27}. We read four layers, $\\mathcal{L}_{\\text{ISP}} = \\{10,13,17,20\\}$"
+    ]
+  },
+  {
+    "index": 9,
+    "key": "review01",
+    "original_bib": {
+      "title": "Unsupervised Real-Time Hallucination Detection Based on the Internal States of Large Language Models",
+      "author": "W. Su and C. Wang and Q. Ai and Y. Hu and Z. Wu and Y. Zhou and Y. Liu",
+      "booktitle": "Findings of the Association for Computational Linguistics: ACL 2024",
+      "pages": "14379--14391",
+      "month": "Aug.",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 9,
+      "key": "review01",
+      "original_title": "Unsupervised Real-Time Hallucination Detection Based on the Internal States of Large Language Models",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Unsupervised+Real-Time+Hallucination+Detection+Based+on+the+Internal+States+of+Large+Language+Models&btnG=",
+      "matched_title": "Unsupervised real-time hallucination detection based on the internal states of large language models",
+      "matched_meta": "W Su, C Wang, Q Ai, Y Hu, Z Wu… - Findings of the …, 2024 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/2024.findings-acl.854/",
+      "bibtex_raw": "@inproceedings{su2024unsupervised,\n  title={Unsupervised real-time hallucination detection based on the internal states of large language models},\n  author={Su, Weihang and Wang, Changyue and Ai, Qingyao and Hu, Yiran and Wu, Zhijing and Zhou, Yujia and Liu, Yiqun},\n  booktitle={Findings of the Association for Computational Linguistics: ACL 2024},\n  pages={14379--14391},\n  year={2024}\n}",
+      "screenshots": [
+        "reference_009_search.png",
+        "reference_009_cite_popup.png",
+        "reference_009_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Unsupervised Real-Time Hallucination Detection based on the Internal States of Large Language Models",
+      "authors": [
+        "Su, Weihang",
+        "Wang, Changyue",
+        "Ai, Qingyao",
+        "Hu, Yiran",
+        "Wu, Zhijing",
+        "Zhou, Yujia",
+        "Liu, Yiqun"
+      ],
+      "year": "2024",
+      "venue": "Findings of the Association for Computational Linguistics ACL 2024",
+      "doi": "10.18653/v1/2024.findings-acl.854",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.854",
+      "volume": "",
+      "issue": "",
+      "page": "14379-14391"
+    },
+    "arxiv": null,
+    "contexts": [
+      "It is especially challenging to detect incorrect answers during inference if applications are focused on using small, frozen open-weight models for privacy, memory or latency considerations. Some well-known black-box detectors, such as SelfCheckGPT \\cite{review21} and Semantic Entropy \\cite{kuhn2023",
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 10,
+    "key": "review12",
+    "original_bib": {
+      "title": "{LLM-Check}: Investigating Detection of Hallucinations in Large Language Models",
+      "author": "G. Sriramanan and S. Bharti and V. S. Sadasivan and S. Saha and P. Kattakinda and S. Feizi",
+      "booktitle": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+      "volume": "37",
+      "pages": "34188--34216",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 10,
+      "key": "review12",
+      "original_title": "LLM-Check: Investigating Detection of Hallucinations in Large Language Models",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=LLM-Check%3A+Investigating+Detection+of+Hallucinations+in+Large+Language+Models&btnG=",
+      "matched_title": "Llm-check: Investigating detection of hallucinations in large language models",
+      "matched_meta": "G Sriramanan, S Bharti, VS Sadasivan… - Advances in neural …, 2024 - proceedings.neurips.cc",
+      "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/3c1e1fdf305195cd620c118aaa9717ad-Abstract-Conference.html",
+      "bibtex_raw": "@article{sriramanan2024llm,\n  title={Llm-check: Investigating detection of hallucinations in large language models},\n  author={Sriramanan, Gaurang and Bharti, Siddhant and Sadasivan, Vinu Sankar and Saha, Shoumik and Kattakinda, Priyatham and Feizi, Soheil},\n  journal={Advances in neural information processing systems},\n  volume={37},\n  pages={34188--34216},\n  year={2024}\n}",
+      "screenshots": [
+        "reference_010_search.png",
+        "reference_010_cite_popup.png",
+        "reference_010_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "LLM-Check: Investigating Detection of Hallucinations in Large Language Models",
+      "authors": [
+        "Sriramanan, Gaurang",
+        "Bharti, Siddhant",
+        "Sadasivan, Vinu Sankar",
+        "Saha, Shoumik",
+        "Kattakinda, Priyatham",
+        "Feizi, Soheil"
+      ],
+      "year": "2024",
+      "venue": "Advances in Neural Information Processing Systems 37",
+      "doi": "10.52202/079017-1077",
+      "url": "https://doi.org/10.52202/079017-1077",
+      "volume": "",
+      "issue": "",
+      "page": "34188-34216"
+    },
+    "arxiv": null,
+    "contexts": [
+      "It is especially challenging to detect incorrect answers during inference if applications are focused on using small, frozen open-weight models for privacy, memory or latency considerations. Some well-known black-box detectors, such as SelfCheckGPT \\cite{review21} and Semantic Entropy \\cite{kuhn2023",
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit",
+      "White box hallucination detection on a frozen 1.1B language model relies on benchmark artifacts, target labels and the manner of handling the mitigation. The high raw scores of HaluEval demonstrate the need for length matching and TF-IDF controls prior to assuming high accuracy as true factual error"
+    ]
+  },
+  {
+    "index": 11,
+    "key": "review29",
+    "original_bib": {
+      "title": "{HaluEval}: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models",
+      "author": "J. Li and X. Cheng and W. X. Zhao and J. Y. Nie and J. R. Wen",
+      "booktitle": "Proc. Conf. Empir. Methods Nat. Lang. Process. (EMNLP)",
+      "pages": "6449--6464",
+      "month": "Dec.",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 11,
+      "key": "review29",
+      "original_title": "HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=HaluEval%3A+A+Large-Scale+Hallucination+Evaluation+Benchmark+for+Large+Language+Models&btnG=",
+      "matched_title": "Halueval: A large-scale hallucination evaluation benchmark for large language models",
+      "matched_meta": "J Li, X Cheng, X Zhao, JY Nie… - Proceedings of the 2023 …, 2023 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/2023.emnlp-main.397/",
+      "bibtex_raw": "@inproceedings{li2023halueval,\n  title={Halueval: A large-scale hallucination evaluation benchmark for large language models},\n  author={Li, Junyi and Cheng, Xiaoxue and Zhao, Xin and Nie, Jian-Yun and Wen, Ji-Rong},\n  booktitle={Proceedings of the 2023 conference on empirical methods in natural language processing},\n  pages={6449--6464},\n  year={2023}\n}",
+      "screenshots": [
+        "reference_011_search.png",
+        "reference_011_cite_popup.png",
+        "reference_011_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models",
+      "authors": [
+        "Li, Junyi",
+        "Cheng, Xiaoxue",
+        "Zhao, Xin",
+        "Nie, Jian-Yun",
+        "Wen, Ji-Rong"
+      ],
+      "year": "2023",
+      "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+      "doi": "10.18653/v1/2023.emnlp-main.397",
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.397",
+      "volume": "",
+      "issue": "",
+      "page": "6449-6464"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Although promising in-domain results have been reported in the white-box probing literature, several practical challenges make the use of this in the real world difficult. First, off-the-shelf hallucination benchmarks, like HaluEval \\cite{review29}, compare the human or reference answers with ``hall",
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie",
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit",
+      "As shown in Fig.~\\ref{fig:protocol}, our evaluation uses 10 public Hugging Face benchmarks with 32,590 sequences in three tracks (exact number of sequences, splits, and exclusions are shown in Table~\\ref{tab:datasets}). Track 1 uses 5-fold GroupKFold cross-validation of 5 in-domain datasets from Hal"
+    ]
+  },
+  {
+    "index": 12,
+    "key": "review28",
+    "original_bib": {
+      "title": "Inference-Time Intervention: Eliciting Truthful Answers From a Language Model",
+      "author": "K. Li and O. Patel and F. Vi{\\'e}gas and H. Pfister and M. Wattenberg",
+      "booktitle": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+      "volume": "36",
+      "pages": "41451--41530",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 12,
+      "key": "review28",
+      "original_title": "Inference-Time Intervention: Eliciting Truthful Answers From a Language Model",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Inference-Time+Intervention%3A+Eliciting+Truthful+Answers+From+a+Language+Model&btnG=",
+      "matched_title": "Inference-time intervention: Eliciting truthful answers from a language model",
+      "matched_meta": "K Li, O Patel, F Viégas, H Pfister… - Advances in neural …, 2023 - proceedings.neurips.cc",
+      "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/81b8390039b7302c909cb769f8b6cd93-Abstract-Conference.html",
+      "bibtex_raw": "@article{li2023inference,\n  title={Inference-time intervention: Eliciting truthful answers from a language model},\n  author={Li, Kenneth and Patel, Oam and Vi{\\'e}gas, Fernanda and Pfister, Hanspeter and Wattenberg, Martin},\n  journal={Advances in neural information processing systems},\n  volume={36},\n  pages={41451--41530},\n  year={2023}\n}",
+      "screenshots": [
+        "reference_012_search.png",
+        "reference_012_cite_popup.png",
+        "reference_012_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Inference-Time Intervention: Eliciting Truthful Answers from a Language Model",
+      "authors": [
+        "Li, Kenneth",
+        "Patel, Oam",
+        "Viégas, Fernanda",
+        "Pfister, Hanspeter",
+        "Wattenberg, Martin"
+      ],
+      "year": "2023",
+      "venue": "Advances in Neural Information Processing Systems 36",
+      "doi": "10.52202/075280-1797",
+      "url": "https://doi.org/10.52202/075280-1797",
+      "volume": "",
+      "issue": "",
+      "page": "41451-41530"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Linear hidden-state probing \\cite{review27,review28} as well as attention patterns \\cite{review09,review11} have been studied in the past. Token entropy and energy \\cite{review04,review17} have been investigated, as have multi-sample black-box consistency \\cite{review21} and retrieval-based revision",
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 13,
+    "key": "review09",
+    "original_bib": {
+      "title": "The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns",
+      "author": "E. Hajji and A. Bouguerra and F. Arnez",
+      "booktitle": "Proc. AAAI Symp. Ser.",
+      "volume": "7",
+      "number": "1",
+      "pages": "177--184",
+      "month": "Nov.",
+      "year": "2025"
+    },
+    "scholar": {
+      "index": 13,
+      "key": "review09",
+      "original_title": "The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=The+Map+of+Misbelief%3A+Tracing+Intrinsic+and+Extrinsic+Hallucinations+Through+Attention+Patterns&btnG=",
+      "matched_title": "The map of misbelief: tracing intrinsic and extrinsic hallucinations through attention patterns",
+      "matched_meta": "E Hajji, A Bouguerra, F Arnez - Proceedings of the AAAI Symposium …, 2025 - ojs.aaai.org",
+      "publisher_url": "https://ojs.aaai.org/index.php/AAAI-SS/article/view/36884",
+      "bibtex_raw": "@inproceedings{hajji2025map,\n  title={The map of misbelief: tracing intrinsic and extrinsic hallucinations through attention patterns},\n  author={Hajji, Elyes and Bouguerra, Aymen and Arnez, Fabio},\n  booktitle={Proceedings of the AAAI Symposium Series},\n  volume={7},\n  number={1},\n  pages={177--184},\n  year={2025}\n}",
+      "screenshots": [
+        "reference_013_search.png",
+        "reference_013_cite_popup.png",
+        "reference_013_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "The Map of Misbelief: Tracing Intrinsic and Extrinsic\nHallucinations Through Attention Patterns",
+      "authors": [
+        "Hajji, Elyes",
+        "Bouguerra, Aymen",
+        "Arnez, Fabio"
+      ],
+      "year": "2025",
+      "venue": "Proceedings of the AAAI Symposium Series",
+      "doi": "10.1609/aaaiss.v7i1.36884",
+      "url": "https://doi.org/10.1609/aaaiss.v7i1.36884",
+      "volume": "7",
+      "issue": "1",
+      "page": "177-184"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Linear hidden-state probing \\cite{review27,review28} as well as attention patterns \\cite{review09,review11} have been studied in the past. Token entropy and energy \\cite{review04,review17} have been investigated, as have multi-sample black-box consistency \\cite{review21} and retrieval-based revision",
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit",
+      "White box hallucination detection on a frozen 1.1B language model relies on benchmark artifacts, target labels and the manner of handling the mitigation. The high raw scores of HaluEval demonstrate the need for length matching and TF-IDF controls prior to assuming high accuracy as true factual error"
+    ]
+  },
+  {
+    "index": 14,
+    "key": "review11",
+    "original_bib": {
+      "title": "Uncertainty-Aware Attention Heads: Efficient Unsupervised Uncertainty Quantification for {LLMs}",
+      "author": "A. Vazhentsev and L. Rvanova and G. Kuzmin and E. Fadeeva and I. Lazichny and A. Panchenko and A. Shelmanov",
+      "journal": "arXiv preprint arXiv:2505.20045",
+      "year": "2025"
+    },
+    "scholar": {
+      "index": 14,
+      "key": "review11",
+      "original_title": "Uncertainty-Aware Attention Heads: Efficient Unsupervised Uncertainty Quantification for LLMs",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Uncertainty-Aware+Attention+Heads%3A+Efficient+Unsupervised+Uncertainty+Quantification+for+LLMs&btnG=",
+      "matched_title": "Uncertainty-aware attention heads: Efficient unsupervised uncertainty quantification for LLMs",
+      "matched_meta": "A Vazhentsev, L Rvanova, G Kuzmin… - arXiv e …, 2025 - ui.adsabs.harvard.edu",
+      "publisher_url": "https://ui.adsabs.harvard.edu/abs/2025arXiv250520045V/abstract",
+      "bibtex_raw": "@article{vazhentsev2025uncertainty,\n  title={Uncertainty-aware attention heads: Efficient unsupervised uncertainty quantification for LLMs},\n  author={Vazhentsev, Artem and Rvanova, Lyudmila and Kuzmin, Gleb and Fadeeva, Ekaterina and Lazichny, Ivan and Panchenko, Alexander and Panov, Maxim and Baldwin, Timothy and Sachan, Mrinmaya and Nakov, Preslav and others},\n  journal={arXiv e-prints},\n  pages={arXiv--2505},\n  year={2025}\n}",
+      "screenshots": [
+        "reference_014_search.png",
+        "reference_014_cite_popup.png",
+        "reference_014_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": {
+      "error": "HTTP Error 429: Unknown Error"
+    },
+    "contexts": [
+      "Linear hidden-state probing \\cite{review27,review28} as well as attention patterns \\cite{review09,review11} have been studied in the past. Token entropy and energy \\cite{review04,review17} have been investigated, as have multi-sample black-box consistency \\cite{review21} and retrieval-based revision",
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 15,
+    "key": "review04",
+    "original_bib": {
+      "title": "Semantic Energy: Detecting {LLM} Hallucination Beyond Entropy",
+      "author": "H. Ma and J. Pan and J. Liu and Y. Chen and J. T. Zhou and G. Wang and H. Wang",
+      "journal": "arXiv preprint arXiv:2508.14496",
+      "year": "2025"
+    },
+    "scholar": {
+      "index": 15,
+      "key": "review04",
+      "original_title": "Semantic Energy: Detecting LLM Hallucination Beyond Entropy",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Semantic+Energy%3A+Detecting+LLM+Hallucination+Beyond+Entropy&btnG=",
+      "matched_title": "Semantic energy: Detecting llm hallucination beyond entropy",
+      "matched_meta": "H Ma, J Pan, J Liu, Y Chen, JT Zhou, G Wang… - arXiv preprint arXiv …, 2025 - arxiv.org",
+      "publisher_url": "https://arxiv.org/abs/2508.14496",
+      "bibtex_raw": "@article{ma2025semantic,\n  title={Semantic energy: Detecting llm hallucination beyond entropy},\n  author={Ma, Huan and Pan, Jiadong and Liu, Jing and Chen, Yan and Zhou, Joey Tianyi and Wang, Guangyu and Hu, Qinghua and Wu, Hua and Zhang, Changqing and Wang, Haifeng},\n  journal={arXiv preprint arXiv:2508.14496},\n  year={2025}\n}",
+      "screenshots": [
+        "reference_015_search.png",
+        "reference_015_cite_popup.png",
+        "reference_015_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": {
+      "error": "HTTP Error 429: Unknown Error"
+    },
+    "contexts": [
+      "Linear hidden-state probing \\cite{review27,review28} as well as attention patterns \\cite{review09,review11} have been studied in the past. Token entropy and energy \\cite{review04,review17} have been investigated, as have multi-sample black-box consistency \\cite{review21} and retrieval-based revision",
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 16,
+    "key": "review17",
+    "original_bib": {
+      "title": "Learned Hallucination Detection in Black-Box {LLMs} Using Token-Level Entropy Production Rate",
+      "author": "C. Moslonka and H. Randrianarivo and A. Garnier and E. Malherbe",
+      "journal": "arXiv preprint arXiv:2509.04492",
+      "year": "2025"
+    },
+    "scholar": {
+      "index": 16,
+      "key": "review17",
+      "original_title": "Learned Hallucination Detection in Black-Box LLMs Using Token-Level Entropy Production Rate",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Learned+Hallucination+Detection+in+Black-Box+LLMs+Using+Token-Level+Entropy+Production+Rate&btnG=",
+      "matched_title": "Learned hallucination detection in black-box LLMs using token-level entropy production rate",
+      "matched_meta": "C Moslonka, H Randrianarivo, A Garnier… - … on Information Retrieval, 2026 - Springer",
+      "publisher_url": "https://link.springer.com/chapter/10.1007/978-3-032-21289-4_8",
+      "bibtex_raw": "@inproceedings{moslonka2026learned,\n  title={Learned hallucination detection in black-box LLMs using token-level entropy production rate},\n  author={Moslonka, Charles and Randrianarivo, Hicham and Garnier, Arthur and Malherbe, Emmanuel},\n  booktitle={European Conference on Information Retrieval},\n  pages={115--130},\n  year={2026},\n  organization={Springer}\n}",
+      "screenshots": [
+        "reference_016_search.png",
+        "reference_016_cite_popup.png",
+        "reference_016_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Learned Hallucination Detection in Black-Box LLMs Using Token-Level Entropy Production Rate",
+      "authors": [
+        "Moslonka, Charles",
+        "Randrianarivo, Hicham",
+        "Garnier, Arthur",
+        "Malherbe, Emmanuel"
+      ],
+      "year": "2026",
+      "venue": "Lecture Notes in Computer Science",
+      "doi": "10.1007/978-3-032-21289-4_8",
+      "url": "https://doi.org/10.1007/978-3-032-21289-4_8",
+      "volume": "",
+      "issue": "",
+      "page": "115-130"
+    },
+    "arxiv": {
+      "error": "The read operation timed out"
+    },
+    "contexts": [
+      "Linear hidden-state probing \\cite{review27,review28} as well as attention patterns \\cite{review09,review11} have been studied in the past. Token entropy and energy \\cite{review04,review17} have been investigated, as have multi-sample black-box consistency \\cite{review21} and retrieval-based revision",
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 17,
+    "key": "review25",
+    "original_bib": {
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive {NLP} Tasks",
+      "author": "P. Lewis and E. Perez and A. Piktus and F. Petroni and V. Karpukhin and N. Goyal and D. Kiela",
+      "booktitle": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+      "volume": "33",
+      "pages": "9459--9474",
+      "year": "2020"
+    },
+    "scholar": {
+      "index": 17,
+      "key": "review25",
+      "original_title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Retrieval-Augmented+Generation+for+Knowledge-Intensive+NLP+Tasks&btnG=",
+      "matched_title": "Retrieval-augmented generation for knowledge-intensive nlp tasks",
+      "matched_meta": "P Lewis, E Perez, A Piktus, F Petroni… - Advances in neural …, 2020 - proceedings.neurips.cc",
+      "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/6b493230-Abstract.html",
+      "bibtex_raw": "@article{lewis2020retrieval,\n  title={Retrieval-augmented generation for knowledge-intensive nlp tasks},\n  author={Lewis, Patrick and Perez, Ethan and Piktus, Aleksandra and Petroni, Fabio and Karpukhin, Vladimir and Goyal, Naman and K{\\\"u}ttler, Heinrich and Lewis, Mike and Yih, Wen-tau and Rockt{\\\"a}schel, Tim and others},\n  journal={Advances in neural information processing systems},\n  volume={33},\n  pages={9459--9474},\n  year={2020}\n}",
+      "screenshots": [
+        "reference_017_search.png",
+        "reference_017_cite_popup.png",
+        "reference_017_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": null,
+    "contexts": [
+      "Linear hidden-state probing \\cite{review27,review28} as well as attention patterns \\cite{review09,review11} have been studied in the past. Token entropy and energy \\cite{review04,review17} have been investigated, as have multi-sample black-box consistency \\cite{review21} and retrieval-based revision",
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 18,
+    "key": "review33",
+    "original_bib": {
+      "title": "{RARR}: Researching and Revising What Language Models Say, Using Language Models",
+      "author": "L. Gao and Z. Dai and P. Pasupat and A. Chen and A. T. Chaganty and Y. Fan and K. Guu",
+      "booktitle": "Proc. 61st Annu. Meeting Assoc. Comput. Linguist. (ACL)",
+      "pages": "16477--16508",
+      "month": "Jul.",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 18,
+      "key": "review33",
+      "original_title": "RARR: Researching and Revising What Language Models Say, Using Language Models",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=RARR%3A+Researching+and+Revising+What+Language+Models+Say%2C+Using+Language+Models&btnG=",
+      "matched_title": "Rarr: Researching and revising what language models say, using language models",
+      "matched_meta": "L Gao, Z Dai, P Pasupat, A Chen… - Proceedings of the …, 2023 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/2023.acl-long.910/",
+      "bibtex_raw": "@inproceedings{gao2023rarr,\n  title={Rarr: Researching and revising what language models say, using language models},\n  author={Gao, Luyu and Dai, Zhuyun and Pasupat, Panupong and Chen, Anthony and Chaganty, Arun Tejasvi and Fan, Yicheng and Zhao, Vincent and Lao, Ni and Lee, Hongrae and Juan, Da-Cheng and others},\n  booktitle={Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},\n  pages={16477--16508},\n  year={2023}\n}",
+      "screenshots": [
+        "reference_018_search.png",
+        "reference_018_cite_popup.png",
+        "reference_018_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "RARR: Researching and Revising What Language Models Say, Using Language Models",
+      "authors": [
+        "Gao, Luyu",
+        "Dai, Zhuyun",
+        "Pasupat, Panupong",
+        "Chen, Anthony",
+        "Chaganty, Arun Tejasvi",
+        "Fan, Yicheng",
+        "Zhao, Vincent",
+        "Lao, Ni",
+        "Lee, Hongrae",
+        "Juan, Da-Cheng",
+        "Guu, Kelvin"
+      ],
+      "year": "2023",
+      "venue": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "doi": "10.18653/v1/2023.acl-long.910",
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.910",
+      "volume": "",
+      "issue": "",
+      "page": "16477-16508"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Linear hidden-state probing \\cite{review27,review28} as well as attention patterns \\cite{review09,review11} have been studied in the past. Token entropy and energy \\cite{review04,review17} have been investigated, as have multi-sample black-box consistency \\cite{review21} and retrieval-based revision",
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 19,
+    "key": "review37",
+    "original_bib": {
+      "title": "A Multitask, Multilingual, Multimodal Evaluation of {ChatGPT} on Reasoning, Hallucination, and Interactivity",
+      "author": "Y. Bang and S. Cahyawijaya and N. Lee and W. Dai and D. Su and B. Wilie and P. Fung",
+      "booktitle": "Proc. 13th Int. Joint Conf. Nat. Lang. Process. 3rd Conf. Asia-Pacific Chapter Assoc. Comput. Linguist. (IJCNLP-AACL)",
+      "pages": "675--718",
+      "month": "Nov.",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 19,
+      "key": "review37",
+      "original_title": "A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=A+Multitask%2C+Multilingual%2C+Multimodal+Evaluation+of+ChatGPT+on+Reasoning%2C+Hallucination%2C+and+Interactivity&btnG=",
+      "matched_title": "A multitask, multilingual, multimodal evaluation of chatgpt on reasoning, hallucination, and interactivity",
+      "matched_meta": "Y Bang, S Cahyawijaya, N Lee, W Dai… - Proceedings of the …, 2023 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/2023.ijcnlp-main.45/",
+      "bibtex_raw": "@inproceedings{bang2023multitask,\n  title={A multitask, multilingual, multimodal evaluation of chatgpt on reasoning, hallucination, and interactivity},\n  author={Bang, Yejin and Cahyawijaya, Samuel and Lee, Nayeon and Dai, Wenliang and Su, Dan and Wilie, Bryan and Lovenia, Holy and Ji, Ziwei and Yu, Tiezheng and Chung, Willy and others},\n  booktitle={Proceedings of the 13th international joint conference on natural language processing and the 3rd conference of the asia-pacific chapter of the association for computational linguistics (volume 1: Long papers)},\n  pages={675--718},\n  year={2023}\n}",
+      "screenshots": [
+        "reference_019_search.png",
+        "reference_019_cite_popup.png",
+        "reference_019_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity",
+      "authors": [
+        "Bang, Yejin",
+        "Cahyawijaya, Samuel",
+        "Lee, Nayeon",
+        "Dai, Wenliang",
+        "Su, Dan",
+        "Wilie, Bryan",
+        "Lovenia, Holy",
+        "Ji, Ziwei",
+        "Yu, Tiezheng",
+        "Chung, Willy",
+        "Do, Quyet V.",
+        "Xu, Yan",
+        "Fung, Pascale"
+      ],
+      "year": "2023",
+      "venue": "Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "doi": "10.18653/v1/2023.ijcnlp-main.45",
+      "url": "https://doi.org/10.18653/v1/2023.ijcnlp-main.45",
+      "volume": "",
+      "issue": "",
+      "page": "675-718"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 20,
+    "key": "review23",
+    "original_bib": {
+      "title": "{FActScore}: Fine-Grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+      "author": "S. Min and K. Krishna and X. Lyu and M. Lewis and W. T. Yih and P. Koh and H. Hajishirzi",
+      "booktitle": "Proc. Conf. Empir. Methods Nat. Lang. Process. (EMNLP)",
+      "pages": "12076--12100",
+      "month": "Dec.",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 20,
+      "key": "review23",
+      "original_title": "FActScore: Fine-Grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=FActScore%3A+Fine-Grained+Atomic+Evaluation+of+Factual+Precision+in+Long+Form+Text+Generation&btnG=",
+      "matched_title": "FActScore: Fine-grained atomic evaluation of factual precision in long form text generation",
+      "matched_meta": "S Min, K Krishna, X Lyu, M Lewis, W Yih… - Proceedings of the …, 2023 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/2023.emnlp-main.741/",
+      "bibtex_raw": "@inproceedings{min2023factscore,\n  title={FActScore: Fine-grained atomic evaluation of factual precision in long form text generation},\n  author={Min, Sewon and Krishna, Kalpesh and Lyu, Xinxi and Lewis, Mike and Yih, Wen-tau and Koh, Pang and Iyyer, Mohit and Zettlemoyer, Luke and Hajishirzi, Hannaneh},\n  booktitle={Proceedings of the 2023 conference on empirical methods in natural language processing},\n  pages={12076--12100},\n  year={2023}\n}",
+      "screenshots": [
+        "reference_020_search.png",
+        "reference_020_cite_popup.png",
+        "reference_020_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+      "authors": [
+        "Min, Sewon",
+        "Krishna, Kalpesh",
+        "Lyu, Xinxi",
+        "Lewis, Mike",
+        "Yih, Wen-tau",
+        "Koh, Pang",
+        "Iyyer, Mohit",
+        "Zettlemoyer, Luke",
+        "Hajishirzi, Hannaneh"
+      ],
+      "year": "2023",
+      "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+      "doi": "10.18653/v1/2023.emnlp-main.741",
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.741",
+      "volume": "",
+      "issue": "",
+      "page": "12076-12100"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 21,
+    "key": "review22",
+    "original_bib": {
+      "title": "{TruthfulQA}: Measuring How Models Mimic Human Falsehoods",
+      "author": "S. Lin and J. Hilton and O. Evans",
+      "booktitle": "Proc. 60th Annu. Meeting Assoc. Comput. Linguist. (ACL)",
+      "pages": "3214--3252",
+      "year": "2022"
+    },
+    "scholar": {
+      "index": 21,
+      "key": "review22",
+      "original_title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=TruthfulQA%3A+Measuring+How+Models+Mimic+Human+Falsehoods&btnG=",
+      "matched_title": "Truthfulqa: Measuring how models mimic human falsehoods",
+      "matched_meta": "S Lin, J Hilton, O Evans - Proceedings of the 60th annual meeting …, 2022 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/2022.acl-long.229/",
+      "bibtex_raw": "@inproceedings{lin2022truthfulqa,\n  title={Truthfulqa: Measuring how models mimic human falsehoods},\n  author={Lin, Stephanie and Hilton, Jacob and Evans, Owain},\n  booktitle={Proceedings of the 60th annual meeting of the association for computational linguistics (volume 1: long papers)},\n  pages={3214--3252},\n  year={2022}\n}",
+      "screenshots": [
+        "reference_021_search.png",
+        "reference_021_cite_popup.png",
+        "reference_021_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+      "authors": [
+        "Lin, Stephanie",
+        "Hilton, Jacob",
+        "Evans, Owain"
+      ],
+      "year": "2022",
+      "venue": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "doi": "10.18653/v1/2022.acl-long.229",
+      "url": "https://doi.org/10.18653/v1/2022.acl-long.229",
+      "volume": "",
+      "issue": "",
+      "page": "3214-3252"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie",
+      "As shown in Fig.~\\ref{fig:protocol}, our evaluation uses 10 public Hugging Face benchmarks with 32,590 sequences in three tracks (exact number of sequences, splits, and exclusions are shown in Table~\\ref{tab:datasets}). Track 1 uses 5-fold GroupKFold cross-validation of 5 in-domain datasets from Hal"
+    ]
+  },
+  {
+    "index": 22,
+    "key": "review36",
+    "original_bib": {
+      "title": "Self-Contradictory Hallucinations of Large Language Models: Evaluation, Detection and Mitigation",
+      "author": "N. M{\\\"u}ndler and J. He and S. Jenko and M. Vechev",
+      "journal": "arXiv preprint arXiv:2305.15852",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 22,
+      "key": "review36",
+      "original_title": "Self-Contradictory Hallucinations of Large Language Models: Evaluation, Detection and Mitigation",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Self-Contradictory+Hallucinations+of+Large+Language+Models%3A+Evaluation%2C+Detection+and+Mitigation&btnG=",
+      "matched_title": "Self-contradictory hallucinations of large language models: Evaluation, detection and mitigation",
+      "matched_meta": "N Mündler, J He, S Jenko… - … Conference on Learning …, 2024 - proceedings.iclr.cc",
+      "publisher_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/b0d4b9d3dc41b36cad1d36ddd27858ab-Abstract-Conference.html",
+      "bibtex_raw": "@inproceedings{mundler2024self,\n  title={Self-contradictory hallucinations of large language models: Evaluation, detection and mitigation},\n  author={M{\\\"u}ndler, Niels and He, Jingxuan and Jenko, Slobodan and Vechev, Martin},\n  booktitle={International Conference on Learning Representations},\n  volume={2024},\n  pages={40364--40393},\n  year={2024}\n}",
+      "screenshots": [
+        "reference_022_search.png",
+        "reference_022_cite_popup.png",
+        "reference_022_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Analyzing Hallucinations in Large Language Models: Classification, Causes, Detection, Evaluation, and Mitigation Techniques",
+      "authors": [
+        "DHUMAL, OMKAR",
+        "Devkar, Nikhil",
+        "Kalekar, Rupali"
+      ],
+      "year": "2026",
+      "venue": "International Journal for Research Trends and Innovation",
+      "doi": "10.56975/ijrti.v11i11.302029",
+      "url": "https://doi.org/10.56975/ijrti.v11i11.302029",
+      "volume": "11",
+      "issue": "11",
+      "page": ""
+    },
+    "arxiv": {
+      "source": "arXiv",
+      "title": "Self-contradictory Hallucinations of Large Language Models: Evaluation, Detection and Mitigation",
+      "authors": [
+        "Niels Mündler",
+        "Jingxuan He",
+        "Slobodan Jenko",
+        "Martin Vechev"
+      ],
+      "year": "2023",
+      "venue": "arXiv preprint arXiv:2305.15852",
+      "doi": "10.48550/arXiv.2305.15852",
+      "url": "https://arxiv.org/abs/2305.15852"
+    },
+    "contexts": [
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 23,
+    "key": "review02",
+    "original_bib": {
+      "title": "Prompt-Guided Internal States for Hallucination Detection of Large Language Models ({PRISM})",
+      "author": "F. Zhang and P. Yu and B. Yi and B. Zhang and T. Li and Z. Liu",
+      "journal": "arXiv preprint arXiv:2403.05838",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 23,
+      "key": "review02",
+      "original_title": "Prompt-Guided Internal States for Hallucination Detection of Large Language Models (PRISM)",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Prompt-Guided+Internal+States+for+Hallucination+Detection+of+Large+Language+Models+%28PRISM%29&btnG=",
+      "matched_title": "Prompt-guided internal states for hallucination detection of large language models",
+      "matched_meta": "F Zhang, P Yu, B Yi, B Zhang, T Li… - Proceedings of the 63rd …, 2025 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/2025.acl-long.1058/",
+      "bibtex_raw": "@inproceedings{zhang2025prompt,\n  title={Prompt-guided internal states for hallucination detection of large language models},\n  author={Zhang, Fujie and Yu, Peiqi and Yi, Biao and Zhang, Baolei and Li, Tong and Liu, Zheli},\n  booktitle={Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},\n  pages={21806--21818},\n  year={2025}\n}",
+      "screenshots": [
+        "reference_023_search.png",
+        "reference_023_cite_popup.png",
+        "reference_023_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Prompt-Guided Internal States for Hallucination Detection of Large Language Models",
+      "authors": [
+        "Zhang, Fujie",
+        "Yu, Peiqi",
+        "Yi, Biao",
+        "Zhang, Baolei",
+        "Li, Tong",
+        "Liu, Zheli"
+      ],
+      "year": "2025",
+      "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "doi": "10.18653/v1/2025.acl-long.1058",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.1058",
+      "volume": "",
+      "issue": "",
+      "page": "21806-21818"
+    },
+    "arxiv": {
+      "error": "The read operation timed out"
+    },
+    "contexts": [
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 24,
+    "key": "review05",
+    "original_bib": {
+      "title": "Detecting Hallucination in Large Language Models Through Deep Internal Representation Analysis",
+      "author": "L. Zhang and D. Song and Z. Wu and Y. Tian and C. Zhou and J. Xu and S. Zhang",
+      "booktitle": "Proc. 34th Int. Joint Conf. Artif. Intell. (IJCAI-25)",
+      "pages": "8357--8365",
+      "month": "Aug.",
+      "year": "2025"
+    },
+    "scholar": {
+      "index": 24,
+      "key": "review05",
+      "original_title": "Detecting Hallucination in Large Language Models Through Deep Internal Representation Analysis",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Detecting+Hallucination+in+Large+Language+Models+Through+Deep+Internal+Representation+Analysis&btnG=",
+      "matched_title": "Detecting Hallucination in Large Language Models Through Deep Internal Representation Analysis.",
+      "matched_meta": "L Zhang, D Song, Z Wu, Y Tian, C Zhou, J Xu, Z Yang… - IJCAI, 2025 - ijcai.org",
+      "publisher_url": "https://www.ijcai.org/proceedings/2025/0929.pdf",
+      "bibtex_raw": "@inproceedings{zhang2025detecting,\n  title={Detecting Hallucination in Large Language Models Through Deep Internal Representation Analysis.},\n  author={Zhang, Luan and Song, Dandan and Wu, Zhijing and Tian, Yuhang and Zhou, Changzhi and Xu, Jing and Yang, Ziyi and Zhang, Shuhao},\n  booktitle={IJCAI},\n  pages={8357--8365},\n  year={2025}\n}",
+      "screenshots": [
+        "reference_024_search.png",
+        "reference_024_cite_popup.png",
+        "reference_024_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Detecting Hallucination in Large Language Models Through Deep Internal Representation Analysis",
+      "authors": [
+        "Zhang, Luan",
+        "Song, Dandan",
+        "Wu, Zhijing",
+        "Tian, Yuhang",
+        "Zhou, Changzhi",
+        "Xu, Jing",
+        "Yang, Ziyi",
+        "Zhang, Shuhao"
+      ],
+      "year": "2025",
+      "venue": "Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence",
+      "doi": "10.24963/ijcai.2025/929",
+      "url": "https://doi.org/10.24963/ijcai.2025/929",
+      "volume": "",
+      "issue": "",
+      "page": "8357-8365"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 25,
+    "key": "review13",
+    "original_bib": {
+      "title": "{HalluShift}: Measuring Distribution Shifts Towards Hallucination Detection in {LLMs}",
+      "author": "S. Dasgupta and S. Nath and A. Basu and P. Shamsolmoali and S. Das",
+      "booktitle": "Proc. Int. Joint Conf. Neural Netw. (IJCNN)",
+      "pages": "1--8",
+      "month": "Jun.",
+      "year": "2025"
+    },
+    "scholar": {
+      "index": 25,
+      "key": "review13",
+      "original_title": "HalluShift: Measuring Distribution Shifts Towards Hallucination Detection in LLMs",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=HalluShift%3A+Measuring+Distribution+Shifts+Towards+Hallucination+Detection+in+LLMs&btnG=",
+      "matched_title": "Hallushift: Measuring distribution shifts towards hallucination detection in llms",
+      "matched_meta": "S Dasgupta, S Nath, A Basu… - … Joint Conference on …, 2025 - ieeexplore.ieee.org",
+      "publisher_url": "https://ieeexplore.ieee.org/abstract/document/11228484/",
+      "bibtex_raw": "@inproceedings{dasgupta2025hallushift,\n  title={Hallushift: Measuring distribution shifts towards hallucination detection in llms},\n  author={Dasgupta, Sharanya and Nath, Sujoy and Basu, Arkaprabha and Shamsolmoali, Pourya and Das, Swagatam},\n  booktitle={2025 International Joint Conference on Neural Networks (IJCNN)},\n  pages={1--8},\n  year={2025},\n  organization={IEEE}\n}",
+      "screenshots": [
+        "reference_025_search.png",
+        "reference_025_cite_popup.png",
+        "reference_025_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "HalluShift: Measuring Distribution Shifts towards Hallucination Detection in LLMs",
+      "authors": [
+        "Dasgupta, Sharanya",
+        "Nath, Sujoy",
+        "Basu, Arkaprabha",
+        "Shamsolmoali, Pourya",
+        "Das, Swagatam"
+      ],
+      "year": "2025",
+      "venue": "2025 International Joint Conference on Neural Networks (IJCNN)",
+      "doi": "10.1109/ijcnn64981.2025.11228484",
+      "url": "https://doi.org/10.1109/ijcnn64981.2025.11228484",
+      "volume": "",
+      "issue": "",
+      "page": "1-8"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 26,
+    "key": "review14",
+    "original_bib": {
+      "title": "Semantic Entropy Probes: Robust and Cheap Hallucination Detection in {LLMs}",
+      "author": "J. Han and J. Kossen and M. Razzak and L. Schut and S. A. Malik and Y. Gal",
+      "booktitle": "ICML 2024 Workshop on Foundation Models in the Wild",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 26,
+      "key": "review14",
+      "original_title": "Semantic Entropy Probes: Robust and Cheap Hallucination Detection in LLMs",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Semantic+Entropy+Probes%3A+Robust+and+Cheap+Hallucination+Detection+in+LLMs&btnG=",
+      "matched_title": "Semantic entropy probes: Robust and cheap hallucination detection in llms",
+      "matched_meta": "J Kossen, J Han, M Razzak, L Schut, S Malik… - arXiv preprint arXiv …, 2024 - arxiv.org",
+      "publisher_url": "https://arxiv.org/abs/2406.15927",
+      "bibtex_raw": "@article{kossen2024semantic,\n  title={Semantic entropy probes: Robust and cheap hallucination detection in llms},\n  author={Kossen, Jannik and Han, Jiatong and Razzak, Muhammed and Schut, Lisa and Malik, Shreshth and Gal, Yarin},\n  journal={arXiv preprint arXiv:2406.15927},\n  year={2024}\n}",
+      "screenshots": [
+        "reference_026_search.png",
+        "reference_026_cite_popup.png",
+        "reference_026_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": {
+      "source": "arXiv",
+      "title": "Semantic Entropy Probes: Robust and Cheap Hallucination Detection in LLMs",
+      "authors": [
+        "Jannik Kossen",
+        "Jiatong Han",
+        "Muhammed Razzak",
+        "Lisa Schut",
+        "Shreshth Malik",
+        "Yarin Gal"
+      ],
+      "year": "2024",
+      "venue": "arXiv preprint arXiv:2406.15927",
+      "doi": "10.48550/arXiv.2406.15927",
+      "url": "https://arxiv.org/abs/2406.15927"
+    },
+    "contexts": [
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 27,
+    "key": "review38",
+    "original_bib": {
+      "title": "Truth Forest: Toward Multi-Scale Truthfulness in Large Language Models Through Intervention Without Tuning",
+      "author": "Z. Chen and X. Sun and X. Jiao and F. Lian and Z. Kang and D. Wang and C. Xu",
+      "booktitle": "Proc. AAAI Conf. Artif. Intell.",
+      "volume": "38",
+      "number": "19",
+      "pages": "20967--20974",
+      "month": "Mar.",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 27,
+      "key": "review38",
+      "original_title": "Truth Forest: Toward Multi-Scale Truthfulness in Large Language Models Through Intervention Without Tuning",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Truth+Forest%3A+Toward+Multi-Scale+Truthfulness+in+Large+Language+Models+Through+Intervention+Without+Tuning&btnG=",
+      "matched_title": "Truth forest: Toward multi-scale truthfulness in large language models through intervention without tuning",
+      "matched_meta": "Z Chen, X Sun, X Jiao, F Lian, Z Kang… - Proceedings of the …, 2024 - ojs.aaai.org",
+      "publisher_url": "https://ojs.aaai.org/index.php/AAAI/article/view/30087",
+      "bibtex_raw": "@inproceedings{chen2024truth,\n  title={Truth forest: Toward multi-scale truthfulness in large language models through intervention without tuning},\n  author={Chen, Zhongzhi and Sun, Xingwu and Jiao, Xianfeng and Lian, Fengzong and Kang, Zhanhui and Wang, Di and Xu, Chengzhong},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n  volume={38},\n  number={19},\n  pages={20967--20974},\n  year={2024}\n}",
+      "screenshots": [
+        "reference_027_search.png",
+        "reference_027_cite_popup.png",
+        "reference_027_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Truth Forest: Toward Multi-Scale Truthfulness in Large Language Models through Intervention without Tuning",
+      "authors": [
+        "Chen, Zhongzhi",
+        "Sun, Xingwu",
+        "Jiao, Xianfeng",
+        "Lian, Fengzong",
+        "Kang, Zhanhui",
+        "Wang, Di",
+        "Xu, Chengzhong"
+      ],
+      "year": "2024",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "doi": "10.1609/aaai.v38i19.30087",
+      "url": "https://doi.org/10.1609/aaai.v38i19.30087",
+      "volume": "38",
+      "issue": "19",
+      "page": "20967-20974"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \\cite{review35,review18}. There are previously reported factual errors in closed book question answering, biographie"
+    ]
+  },
+  {
+    "index": 28,
+    "key": "review07",
+    "original_bib": {
+      "title": "Uncertainty Quantification for Hallucination Detection in Large Language Models: Foundations, Methodology, and Future Directions",
+      "author": "S. Kang and Y. F. Bakman and D. N. Yaldiz and B. Buyukates and S. Avestimehr",
+      "journal": "arXiv preprint arXiv:2510.12040",
+      "year": "2025"
+    },
+    "scholar": {
+      "index": 28,
+      "key": "review07",
+      "original_title": "Uncertainty Quantification for Hallucination Detection in Large Language Models: Foundations, Methodology, and Future Directions",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Uncertainty+Quantification+for+Hallucination+Detection+in+Large+Language+Models%3A+Foundations%2C+Methodology%2C+and+Future+Directions&btnG=",
+      "matched_title": "Uncertainty quantification for hallucination detection in large language models: Foundations, methodology, and future directions",
+      "matched_meta": "S Kang, YF Bakman, DN Yaldiz… - IEEE BITS the …, 2026 - ieeexplore.ieee.org",
+      "publisher_url": "https://ieeexplore.ieee.org/abstract/document/11512977/",
+      "bibtex_raw": "@article{kang2026uncertainty,\n  title={Uncertainty quantification for hallucination detection in large language models: Foundations, methodology, and future directions},\n  author={Kang, Sungmin and Bakman, Yavuz Faruk and Yaldiz, Duygu Nur and Buyukates, Baturalp and Avestimehr, Salman},\n  journal={IEEE BITS the Information Theory Magazine},\n  year={2026},\n  publisher={IEEE}\n}",
+      "screenshots": [
+        "reference_028_search.png",
+        "reference_028_cite_popup.png",
+        "reference_028_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Uncertainty Quantification for Hallucination Detection in Large Language Models: Foundations, Methodology, and Future Directions",
+      "authors": [
+        "Kang, Sungmin",
+        "Bakman, Yavuz Faruk",
+        "Yaldiz, Duygu Nur",
+        "Buyukates, Baturalp",
+        "Avestimehr, Salman"
+      ],
+      "year": "2025",
+      "venue": "IEEE BITS the Information Theory Magazine",
+      "doi": "10.1109/mbits.2026.3691290",
+      "url": "https://doi.org/10.1109/mbits.2026.3691290",
+      "volume": "5",
+      "issue": "1",
+      "page": "3-19"
+    },
+    "arxiv": {
+      "source": "arXiv",
+      "title": "Uncertainty Quantification for Hallucination Detection in Large Language Models: Foundations, Methodology, and Future Directions",
+      "authors": [
+        "Sungmin Kang",
+        "Yavuz Faruk Bakman",
+        "Duygu Nur Yaldiz",
+        "Baturalp Buyukates",
+        "Salman Avestimehr"
+      ],
+      "year": "2025",
+      "venue": "arXiv preprint arXiv:2510.12040",
+      "doi": "10.48550/arXiv.2510.12040",
+      "url": "https://arxiv.org/abs/2510.12040"
+    },
+    "contexts": [
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 29,
+    "key": "review26",
+    "original_bib": {
+      "title": "{Self-RAG}: Learning to Retrieve, Generate, and Critique Through Self-Reflection",
+      "author": "A. Asai and Z. Wu and Y. Wang and A. Sil and H. Hajishirzi",
+      "booktitle": "Proc. 12th Int. Conf. Learn. Represent. (ICLR)",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 29,
+      "key": "review26",
+      "original_title": "Self-RAG: Learning to Retrieve, Generate, and Critique Through Self-Reflection",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Self-RAG%3A+Learning+to+Retrieve%2C+Generate%2C+and+Critique+Through+Self-Reflection&btnG=",
+      "matched_title": "Self-rag: Learning to retrieve, generate, and critique through self-reflection",
+      "matched_meta": "A Asai, Z Wu, Y Wang, A Sil… - … conference on learning …, 2024 - proceedings.iclr.cc",
+      "publisher_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+      "bibtex_raw": "@inproceedings{asai2024self,\n  title={Self-rag: Learning to retrieve, generate, and critique through self-reflection},\n  author={Asai, Akari and Wu, Zeqiu and Wang, Yizhong and Sil, Avi and Hajishirzi, Hannaneh},\n  booktitle={International conference on learning representations},\n  volume={2024},\n  pages={9112--9141},\n  year={2024}\n}",
+      "screenshots": [
+        "reference_029_search.png",
+        "reference_029_cite_popup.png",
+        "reference_029_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": null,
+    "contexts": [
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 30,
+    "key": "review24",
+    "original_bib": {
+      "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+      "author": "S. Dhuliawala and M. Komeili and J. Xu and R. Raileanu and X. Li and A. Celikyilmaz and J. Weston",
+      "booktitle": "Findings of the Association for Computational Linguistics: ACL 2024",
+      "pages": "3563--3578",
+      "month": "Aug.",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 30,
+      "key": "review24",
+      "original_title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Chain-of-Verification+Reduces+Hallucination+in+Large+Language+Models&btnG=",
+      "matched_title": "Chain-of-verification reduces hallucination in large language models",
+      "matched_meta": "S Dhuliawala, M Komeili, J Xu, R Raileanu… - Findings of the …, 2024 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/2024.findings-acl.212/",
+      "bibtex_raw": "@inproceedings{dhuliawala2024chain,\n  title={Chain-of-verification reduces hallucination in large language models},\n  author={Dhuliawala, Shehzaad and Komeili, Mojtaba and Xu, Jing and Raileanu, Roberta and Li, Xian and Celikyilmaz, Asli and Weston, Jason},\n  booktitle={Findings of the association for computational linguistics: ACL 2024},\n  pages={3563--3578},\n  year={2024}\n}",
+      "screenshots": [
+        "reference_030_search.png",
+        "reference_030_cite_popup.png",
+        "reference_030_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+      "authors": [
+        "Dhuliawala, Shehzaad",
+        "Komeili, Mojtaba",
+        "Xu, Jing",
+        "Raileanu, Roberta",
+        "Li, Xian",
+        "Celikyilmaz, Asli",
+        "Weston, Jason"
+      ],
+      "year": "2024",
+      "venue": "Findings of the Association for Computational Linguistics ACL 2024",
+      "doi": "10.18653/v1/2024.findings-acl.212",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.212",
+      "volume": "",
+      "issue": "",
+      "page": "3563-3578"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 31,
+    "key": "review34",
+    "original_bib": {
+      "title": "{FacTool}: Factuality Detection in Generative {AI}---A Tool Augmented Framework for Multi-Task and Multi-Domain Scenarios",
+      "author": "I. Chern and S. Chern and S. Chen and W. Yuan and K. Feng and C. Zhou and P. Liu",
+      "journal": "arXiv preprint arXiv:2307.13528",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 31,
+      "key": "review34",
+      "original_title": "FacTool: Factuality Detection in Generative AI A Tool Augmented Framework for Multi-Task and Multi-Domain Scenarios",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=FacTool%3A+Factuality+Detection+in+Generative+AI+A+Tool+Augmented+Framework+for+Multi-Task+and+Multi-Domain+Scenarios&btnG=",
+      "matched_title": "FacTool: factuality detection in generative AI--a tool augmented framework for multi-task and multi-domain scenarios",
+      "matched_meta": "I Chern, S Chern, S Chen, W Yuan, K Feng... - arXiv preprint arXiv..., 2023 - arxiv.org",
+      "publisher_url": "https://arxiv.org/abs/2307.13528",
+      "bibtex_raw": "@article{chern2023factool,\n  title={FacTool: factuality detection in generative AI--a tool augmented framework for multi-task and multi-domain scenarios},\n  author={Chern, I and Chern, Steffi and Chen, Shiqi and Yuan, Weizhe and Feng, Kehua and Zhou, Chunting and He, Junxian and Neubig, Graham and Liu, Pengfei and others},\n  journal={arXiv preprint arXiv:2307.13528},\n  year={2023}\n}",
+      "screenshots": [
+        "reference_031_search.png",
+        "reference_031_cite_popup.png",
+        "reference_031_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": {
+      "source": "arXiv",
+      "title": "FacTool: Factuality Detection in Generative AI -- A Tool Augmented Framework for Multi-Task and Multi-Domain Scenarios",
+      "authors": [
+        "I-Chun Chern",
+        "Steffi Chern",
+        "Shiqi Chen",
+        "Weizhe Yuan",
+        "Kehua Feng",
+        "Chunting Zhou",
+        "Junxian He",
+        "Graham Neubig",
+        "Pengfei Liu"
+      ],
+      "year": "2023",
+      "venue": "arXiv preprint arXiv:2307.13528",
+      "doi": "10.48550/arXiv.2307.13528",
+      "url": "https://arxiv.org/abs/2307.13528"
+    },
+    "contexts": [
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 32,
+    "key": "review39",
+    "original_bib": {
+      "title": "{CRITIC}: Large Language Models Can Self-Correct With Tool-Interactive Critiquing",
+      "author": "Z. Gou and Z. Shao and Y. Gong and Y. Shen and Y. Yang and N. Duan and W. Chen",
+      "journal": "arXiv preprint arXiv:2305.11738",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 32,
+      "key": "review39",
+      "original_title": "CRITIC: Large Language Models Can Self-Correct With Tool-Interactive Critiquing",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=CRITIC%3A+Large+Language+Models+Can+Self-Correct+With+Tool-Interactive+Critiquing&btnG=",
+      "matched_title": "Critic: Large language models can self-correct with tool-interactive critiquing",
+      "matched_meta": "Z Gou, Z Shao, Y Gong, Y Yang, N Duan... - International..., 2024 - proceedings.iclr.cc",
+      "publisher_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/fef126561bbf9d4467dbb8d27334b8fe-Abstract-Conference.html",
+      "bibtex_raw": "@inproceedings{gou2024critic,\n  title={Critic: Large language models can self-correct with tool-interactive critiquing},\n  author={Gou, Zhibin and Shao, Zhihong and Gong, Yeyun and Yang, Yujiu and Duan, Nan and Chen, Weizhu and others},\n  booktitle={International Conference on Learning Representations},\n  volume={2024},\n  pages={57734--57811},\n  year={2024}\n}",
+      "screenshots": [
+        "reference_032_search.png",
+        "reference_032_cite_popup.png",
+        "reference_032_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "error": "The read operation timed out"
+    },
+    "arxiv": {
+      "source": "arXiv",
+      "title": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+      "authors": [
+        "Zhibin Gou",
+        "Zhihong Shao",
+        "Yeyun Gong",
+        "Yelong Shen",
+        "Yujiu Yang",
+        "Nan Duan",
+        "Weizhu Chen"
+      ],
+      "year": "2023",
+      "venue": "arXiv preprint arXiv:2305.11738",
+      "doi": "10.48550/arXiv.2305.11738",
+      "url": "https://arxiv.org/abs/2305.11738"
+    },
+    "contexts": [
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 33,
+    "key": "review31",
+    "original_bib": {
+      "title": "Improving Factuality and Reasoning in Language Models Through Multiagent Debate",
+      "author": "Y. Du and S. Li and A. Torralba and J. B. Tenenbaum and I. Mordatch",
+      "booktitle": "Proc. 41st Int. Conf. Mach. Learn. (ICML)",
+      "month": "Jul.",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 33,
+      "key": "review31",
+      "original_title": "Improving Factuality and Reasoning in Language Models Through Multiagent Debate",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Improving+Factuality+and+Reasoning+in+Language+Models+Through+Multiagent+Debate&btnG=",
+      "matched_title": "Improving factuality and reasoning in language models through multiagent debate",
+      "matched_meta": "Y Du, S Li, A Torralba, JB Tenenbaum… - arXiv preprint arXiv …, 2023 - arxiv.org",
+      "publisher_url": "https://arxiv.org/abs/2305.14325",
+      "bibtex_raw": "@article{du2023improving,\n  title={Improving factuality and reasoning in language models through multiagent debate},\n  author={Du, Yilun and Li, Shuang and Torralba, Antonio and Tenenbaum, Joshua B and Mordatch, Igor},\n  journal={arXiv preprint arXiv:2305.14325},\n  year={2023}\n}",
+      "screenshots": [
+        "reference_033_search.png",
+        "reference_033_cite_popup.png",
+        "reference_033_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": {
+      "error": "The read operation timed out"
+    },
+    "contexts": [
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 34,
+    "key": "review15",
+    "original_bib": {
+      "title": "Mitigating {LLM} Hallucination via Behaviorally Calibrated Reinforcement Learning",
+      "author": "J. Wu and J. Liu and Z. Zeng and T. Zhan and T. Cai and W. Huang",
+      "journal": "arXiv preprint arXiv:2512.19920",
+      "year": "2025"
+    },
+    "scholar": {
+      "index": 34,
+      "key": "review15",
+      "original_title": "Mitigating LLM Hallucination via Behaviorally Calibrated Reinforcement Learning",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Mitigating+LLM+Hallucination+via+Behaviorally+Calibrated+Reinforcement+Learning&btnG=",
+      "matched_title": "Mitigating llm hallucination via behaviorally calibrated reinforcement learning",
+      "matched_meta": "J Wu, J Liu, Z Zeng, T Zhan, T Cai, W Huang - arXiv preprint arXiv …, 2025 - arxiv.org",
+      "publisher_url": "https://arxiv.org/abs/2512.19920",
+      "bibtex_raw": "@article{wu2025mitigating,\n  title={Mitigating llm hallucination via behaviorally calibrated reinforcement learning},\n  author={Wu, Jiayun and Liu, Jiashuo and Zeng, Zhiyuan and Zhan, Tianyang and Cai, Tianle and Huang, Wenhao},\n  journal={arXiv preprint arXiv:2512.19920},\n  year={2025}\n}",
+      "screenshots": [
+        "reference_034_search.png",
+        "reference_034_cite_popup.png",
+        "reference_034_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": {
+      "error": "The read operation timed out"
+    },
+    "contexts": [
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 35,
+    "key": "geifman2017selective",
+    "original_bib": {
+      "title": "Selective Classification for Deep Neural Networks",
+      "author": "Y. Geifman and R. El-Yaniv",
+      "booktitle": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+      "volume": "30",
+      "year": "2017"
+    },
+    "scholar": {
+      "index": 35,
+      "key": "geifman2017selective",
+      "original_title": "Selective Classification for Deep Neural Networks",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Selective+Classification+for+Deep+Neural+Networks&btnG=",
+      "matched_title": "Selective classification for deep neural networks",
+      "matched_meta": "Y Geifman, R El-Yaniv - Advances in neural information …, 2017 - proceedings.neurips.cc",
+      "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/7073-selective-classification-for-deep-neural-networks",
+      "bibtex_raw": "@article{geifman2017selective,\n  title={Selective classification for deep neural networks},\n  author={Geifman, Yonatan and El-Yaniv, Ran},\n  journal={Advances in neural information processing systems},\n  volume={30},\n  year={2017}\n}",
+      "screenshots": [
+        "reference_035_search.png",
+        "reference_035_cite_popup.png",
+        "reference_035_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Data Selective Deep Neural Networks For Image Classification",
+      "authors": [
+        "Mendonca, Marcele O. K.",
+        "Ferreira, Jonathas O.",
+        "Diniz, Paulo S. R."
+      ],
+      "year": "2021",
+      "venue": "2021 29th European Signal Processing Conference (EUSIPCO)",
+      "doi": "10.23919/eusipco54536.2021.9616350",
+      "url": "https://doi.org/10.23919/eusipco54536.2021.9616350",
+      "volume": "",
+      "issue": "",
+      "page": "1376-1380"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Previous studies include LLM-Check \\cite{review12}, attention-pattern tracing \\cite{review09}, uncertainty-aware heads \\cite{review11}, predictive entropy surveys \\cite{review07}, token entropy production rates \\cite{review17} and semantic energy \\cite{review04}. Other models, like SelfCheckGPT \\cit"
+    ]
+  },
+  {
+    "index": 36,
+    "key": "zhang2024tinyllama",
+    "original_bib": {
+      "title": "{TinyLlama}: An Open-Source Small Language Model",
+      "author": "P. Zhang and G. Zeng and T. Wang and W. Lu",
+      "journal": "arXiv preprint arXiv:2401.02385",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 36,
+      "key": "zhang2024tinyllama",
+      "original_title": "TinyLlama: An Open-Source Small Language Model",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=TinyLlama%3A+An+Open-Source+Small+Language+Model&btnG=",
+      "matched_title": "Tinyllama: An open-source small language model",
+      "matched_meta": "P Zhang, G Zeng, T Wang, W Lu - arXiv preprint arXiv:2401.02385, 2024 - arxiv.org",
+      "publisher_url": "https://arxiv.org/abs/2401.02385",
+      "bibtex_raw": "@article{zhang2024tinyllama,\n  title={Tinyllama: An open-source small language model},\n  author={Zhang, Peiyuan and Zeng, Guangtao and Wang, Tianduo and Lu, Wei},\n  journal={arXiv preprint arXiv:2401.02385},\n  year={2024}\n}",
+      "screenshots": [
+        "reference_036_search.png",
+        "reference_036_cite_popup.png",
+        "reference_036_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": {
+      "error": "The read operation timed out"
+    },
+    "contexts": [
+      "TRUEGUARD is a white-box hallucination detection framework which makes use of the pre-trained frozen TinyLlama-1.1B-Chat-v1.0 \\cite{zhang2024tinyllama} model. It extracts the internal information from the model to estimate the hallucination probability and make decisions about the handling of an ans"
+    ]
+  },
+  {
+    "index": 37,
+    "key": "dziri2022faithdial",
+    "original_bib": {
+      "title": "{FaithDial}: A Faithful Benchmark for Information-Seeking Dialogue",
+      "author": "N. Dziri and E. Kamalloo and S. Milton and O. Zaiane and M. Yu and E. M. Ponti and S. Reddy",
+      "journal": "Trans. Assoc. Comput. Linguist.",
+      "volume": "10",
+      "pages": "1473--1490",
+      "year": "2022"
+    },
+    "scholar": {
+      "index": 37,
+      "key": "dziri2022faithdial",
+      "original_title": "FaithDial: A Faithful Benchmark for Information-Seeking Dialogue",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=FaithDial%3A+A+Faithful+Benchmark+for+Information-Seeking+Dialogue&btnG=",
+      "matched_title": "Faithdial: A faithful benchmark for information-seeking dialogue",
+      "matched_meta": "N Dziri, E Kamalloo, S Milton, OR Zaïane… - Transactions of the …, 2022 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/2022.tacl-1.84/",
+      "bibtex_raw": "@article{dziri2022faithdial,\n  title={Faithdial: A faithful benchmark for information-seeking dialogue},\n  author={Dziri, Nouha and Kamalloo, Ehsan and Milton, Sivan and Za{\\\"\\i}ane, Osmar R and Yu, Mo and Ponti, Edoardo M and Reddy, Siva},\n  journal={Transactions of the Association for Computational Linguistics},\n  volume={10},\n  pages={1473--1490},\n  year={2022}\n}",
+      "screenshots": [
+        "reference_037_search.png",
+        "reference_037_cite_popup.png",
+        "reference_037_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "<scp>FaithDial</scp>: A Faithful Benchmark for Information-Seeking Dialogue",
+      "authors": [
+        "Dziri, Nouha",
+        "Kamalloo, Ehsan",
+        "Milton, Sivan",
+        "Zaiane, Osmar",
+        "Yu, Mo",
+        "Ponti, Edoardo M.",
+        "Reddy, Siva"
+      ],
+      "year": "2022",
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "doi": "10.1162/tacl_a_00529",
+      "url": "https://doi.org/10.1162/tacl_a_00529",
+      "volume": "10",
+      "issue": "",
+      "page": "1473-1490"
+    },
+    "arxiv": null,
+    "contexts": [
+      "As shown in Fig.~\\ref{fig:protocol}, our evaluation uses 10 public Hugging Face benchmarks with 32,590 sequences in three tracks (exact number of sequences, splits, and exclusions are shown in Table~\\ref{tab:datasets}). Track 1 uses 5-fold GroupKFold cross-validation of 5 in-domain datasets from Hal"
+    ]
+  },
+  {
+    "index": 38,
+    "key": "maynez2020faithfulness",
+    "original_bib": {
+      "title": "On Faithfulness and Factuality in Abstractive Summarization",
+      "author": "J. Maynez and S. Narayan and B. Bohnet and R. McDonald",
+      "booktitle": "Proc. 58th Annu. Meeting Assoc. Comput. Linguist. (ACL)",
+      "pages": "1906--1919",
+      "year": "2020"
+    },
+    "scholar": {
+      "index": 38,
+      "key": "maynez2020faithfulness",
+      "original_title": "On Faithfulness and Factuality in Abstractive Summarization",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=On+Faithfulness+and+Factuality+in+Abstractive+Summarization&btnG=",
+      "matched_title": "On faithfulness and factuality in abstractive summarization",
+      "matched_meta": "J Maynez, S Narayan, B Bohnet… - Proceedings of the 58th …, 2020 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/2020.acl-main.173/",
+      "bibtex_raw": "@inproceedings{maynez2020faithfulness,\n  title={On faithfulness and factuality in abstractive summarization},\n  author={Maynez, Joshua and Narayan, Shashi and Bohnet, Bernd and McDonald, Ryan},\n  booktitle={Proceedings of the 58th annual meeting of the association for computational linguistics},\n  pages={1906--1919},\n  year={2020}\n}",
+      "screenshots": [
+        "reference_038_search.png",
+        "reference_038_cite_popup.png",
+        "reference_038_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "On Faithfulness and Factuality in Abstractive Summarization",
+      "authors": [
+        "Maynez, Joshua",
+        "Narayan, Shashi",
+        "Bohnet, Bernd",
+        "McDonald, Ryan"
+      ],
+      "year": "2020",
+      "venue": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+      "doi": "10.18653/v1/2020.acl-main.173",
+      "url": "https://doi.org/10.18653/v1/2020.acl-main.173",
+      "volume": "",
+      "issue": "",
+      "page": "1906-1919"
+    },
+    "arxiv": null,
+    "contexts": [
+      "As shown in Fig.~\\ref{fig:protocol}, our evaluation uses 10 public Hugging Face benchmarks with 32,590 sequences in three tracks (exact number of sequences, splits, and exclusions are shown in Table~\\ref{tab:datasets}). Track 1 uses 5-fold GroupKFold cross-validation of 5 in-domain datasets from Hal"
+    ]
+  },
+  {
+    "index": 39,
+    "key": "thorne2018fever",
+    "original_bib": {
+      "title": "{FEVER}: A Large-Scale Dataset for Fact Extraction and VERification",
+      "author": "J. Thorne and A. Vlachos and C. Christodoulopoulos and A. Mittal",
+      "booktitle": "Proc. Conf. North Amer. Chapter Assoc. Comput. Linguist.: Human Lang. Technol. (NAACL-HLT)",
+      "pages": "809--819",
+      "year": "2018"
+    },
+    "scholar": {
+      "index": 39,
+      "key": "thorne2018fever",
+      "original_title": "FEVER: A Large-Scale Dataset for Fact Extraction and VERification",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=FEVER%3A+A+Large-Scale+Dataset+for+Fact+Extraction+and+VERification&btnG=",
+      "matched_title": "FEVER: a large-scale dataset for fact extraction and VERification",
+      "matched_meta": "J Thorne, A Vlachos… - Proceedings of the …, 2018 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/N18-1074/",
+      "bibtex_raw": "@inproceedings{thorne2018fever,\n  title={FEVER: a large-scale dataset for fact extraction and VERification},\n  author={Thorne, James and Vlachos, Andreas and Christodoulopoulos, Christos and Mittal, Arpit},\n  booktitle={Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long Papers)},\n  pages={809--819},\n  year={2018}\n}",
+      "screenshots": [
+        "reference_039_search.png",
+        "reference_039_cite_popup.png",
+        "reference_039_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "FEVER: a Large-scale Dataset for Fact Extraction and VERification",
+      "authors": [
+        "Thorne, James",
+        "Vlachos, Andreas",
+        "Christodoulopoulos, Christos",
+        "Mittal, Arpit"
+      ],
+      "year": "2018",
+      "venue": "Proceedings of the 2018 Conference of the North American Chapter of\n          the Association for Computational Linguistics: Human Language\n          Technologies, Volume 1 (Long Papers)",
+      "doi": "10.18653/v1/n18-1074",
+      "url": "https://doi.org/10.18653/v1/n18-1074",
+      "volume": "",
+      "issue": "",
+      "page": "809-819"
+    },
+    "arxiv": null,
+    "contexts": [
+      "As shown in Fig.~\\ref{fig:protocol}, our evaluation uses 10 public Hugging Face benchmarks with 32,590 sequences in three tracks (exact number of sequences, splits, and exclusions are shown in Table~\\ref{tab:datasets}). Track 1 uses 5-fold GroupKFold cross-validation of 5 in-domain datasets from Hal"
+    ]
+  },
+  {
+    "index": 40,
+    "key": "joshi2017triviaqa",
+    "original_bib": {
+      "title": "{TriviaQA}: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension",
+      "author": "M. Joshi and E. Choi and D. S. Weld and L. Zettlemoyer",
+      "booktitle": "Proc. 55th Annu. Meeting Assoc. Comput. Linguist. (ACL)",
+      "pages": "1601--1611",
+      "year": "2017"
+    },
+    "scholar": {
+      "index": 40,
+      "key": "joshi2017triviaqa",
+      "original_title": "TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=TriviaQA%3A+A+Large+Scale+Distantly+Supervised+Challenge+Dataset+for+Reading+Comprehension&btnG=",
+      "matched_title": "Triviaqa: A large scale distantly supervised challenge dataset for reading comprehension",
+      "matched_meta": "M Joshi, E Choi, DS Weld… - Proceedings of the 55th …, 2017 - aclanthology.org",
+      "publisher_url": "https://aclanthology.org/P17-1147/",
+      "bibtex_raw": "@inproceedings{joshi2017triviaqa,\n  title={Triviaqa: A large scale distantly supervised challenge dataset for reading comprehension},\n  author={Joshi, Mandar and Choi, Eunsol and Weld, Daniel S and Zettlemoyer, Luke},\n  booktitle={Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},\n  pages={1601--1611},\n  year={2017}\n}",
+      "screenshots": [
+        "reference_040_search.png",
+        "reference_040_cite_popup.png",
+        "reference_040_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for\n            Reading Comprehension",
+      "authors": [
+        "Joshi, Mandar",
+        "Choi, Eunsol",
+        "Weld, Daniel",
+        "Zettlemoyer, Luke"
+      ],
+      "year": "2017",
+      "venue": "Proceedings of the 55th Annual Meeting of the Association for\n          Computational Linguistics (Volume 1: Long Papers)",
+      "doi": "10.18653/v1/p17-1147",
+      "url": "https://doi.org/10.18653/v1/p17-1147",
+      "volume": "",
+      "issue": "",
+      "page": "1601-1611"
+    },
+    "arxiv": null,
+    "contexts": [
+      "As shown in Fig.~\\ref{fig:protocol}, our evaluation uses 10 public Hugging Face benchmarks with 32,590 sequences in three tracks (exact number of sequences, splits, and exclusions are shown in Table~\\ref{tab:datasets}). Track 1 uses 5-fold GroupKFold cross-validation of 5 in-domain datasets from Hal"
+    ]
+  },
+  {
+    "index": 41,
+    "key": "nadeau2003inference",
+    "original_bib": {
+      "title": "Inference for the Generalization Error",
+      "author": "C. Nadeau and Y. Bengio",
+      "journal": "Mach. Learn.",
+      "volume": "52",
+      "number": "3",
+      "pages": "239--281",
+      "year": "2003"
+    },
+    "scholar": {
+      "index": 41,
+      "key": "nadeau2003inference",
+      "original_title": "Inference for the Generalization Error",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Inference+for+the+Generalization+Error&btnG=",
+      "matched_title": "Inference for the generalization error",
+      "matched_meta": "C Nadeau, Y Bengio - Advances in neural information …, 1999 - proceedings.neurips.cc",
+      "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/1999/hash/7d12b66d3df6af8d429c1a357d8b9e1a-Abstract.html",
+      "bibtex_raw": "@article{nadeau1999inference,\n  title={Inference for the generalization error},\n  author={Nadeau, Claude and Bengio, Yoshua},\n  journal={Advances in neural information processing systems},\n  volume={12},\n  year={1999}\n}",
+      "screenshots": [
+        "reference_041_search.png",
+        "reference_041_cite_popup.png",
+        "reference_041_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": {
+      "source": "CrossRef",
+      "title": "Inference for the Generalization Error",
+      "authors": [
+        "Nadeau, Claude",
+        "Bengio, Yoshua"
+      ],
+      "year": "2003",
+      "venue": "Machine Learning",
+      "doi": "10.1023/a:1024068626366",
+      "url": "https://doi.org/10.1023/a:1024068626366",
+      "volume": "52",
+      "issue": "3",
+      "page": "239-281"
+    },
+    "arxiv": null,
+    "contexts": [
+      "Track 1: Four artifact controls on CPU with the same five folds: answer length (LEN); answer text TF-IDF; shuffled label checks; pairs matched within 2 tokens. In Track 2, we compare the cosine similarity between probes within and across domains compared to a random baseline, along with length contr"
+    ]
+  },
+  {
+    "index": 42,
+    "key": "burns2023discovering",
+    "original_bib": {
+      "title": "Discovering Latent Knowledge in Language Models Without Supervision",
+      "author": "C. Burns and H. Ye and D. Klein and J. Steinhardt",
+      "booktitle": "Proc. 11th Int. Conf. Learn. Represent. (ICLR)",
+      "year": "2023"
+    },
+    "scholar": {
+      "index": 42,
+      "key": "burns2023discovering",
+      "original_title": "Discovering Latent Knowledge in Language Models Without Supervision",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Discovering+Latent+Knowledge+in+Language+Models+Without+Supervision&btnG=",
+      "matched_title": "Discovering latent knowledge in language models without supervision",
+      "matched_meta": "C Burns, H Ye, D Klein, J Steinhardt - arXiv preprint arXiv:2212.03827, 2022 - arxiv.org",
+      "publisher_url": "https://arxiv.org/abs/2212.03827",
+      "bibtex_raw": "@article{burns2022discovering,\n  title={Discovering latent knowledge in language models without supervision},\n  author={Burns, Collin and Ye, Haotian and Klein, Dan and Steinhardt, Jacob},\n  journal={arXiv preprint arXiv:2212.03827},\n  year={2022}\n}",
+      "screenshots": [
+        "reference_042_search.png",
+        "reference_042_cite_popup.png",
+        "reference_042_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": {
+      "error": "The read operation timed out"
+    },
+    "contexts": [
+      "We have six main limitations to our study: Only a single frozen 1.1B model was tested, so results may differ at larger scales; Teacher forcing on Datasets 1-9 may retain subtle artifacts from the datasets; The 250-question TriviaQA test set limits statistical power to separate the performance of TRU"
+    ]
+  },
+  {
+    "index": 43,
+    "key": "chen2024inside",
+    "original_bib": {
+      "title": "{INSIDE}: {LLMs}' Internal States Retain the Power of Hallucination Detection",
+      "author": "C. Chen and K. Liu and Z. Chen and Y. Gu and Y. Wu and M. Tao and Z. Fu and J. Ye",
+      "booktitle": "Proc. 12th Int. Conf. Learn. Represent. (ICLR)",
+      "year": "2024"
+    },
+    "scholar": {
+      "index": 43,
+      "key": "chen2024inside",
+      "original_title": "INSIDE: LLMs' Internal States Retain the Power of Hallucination Detection",
+      "scholar_search_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=INSIDE%3A+LLMs%27+Internal+States+Retain+the+Power+of+Hallucination+Detection&btnG=",
+      "matched_title": "INSIDE: LLMs' internal states retain the power of hallucination detection",
+      "matched_meta": "C Chen, K Liu, Z Chen, Y Gu, Y Wu… - International …, 2024 - proceedings.iclr.cc",
+      "publisher_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/0d1986a61e30e5fa408c81216a616e20-Abstract-Conference.html",
+      "bibtex_raw": "@inproceedings{chen2024inside,\n  title={INSIDE: LLMs' internal states retain the power of hallucination detection},\n  author={Chen, Chao and Liu, Kai and Chen, Ze and Gu, Yi and Wu, Yue and Tao, Mingyuan and Fu, Zhihang and Ye, Jieping},\n  booktitle={International Conference on Learning Representations},\n  volume={2024},\n  pages={3056--3076},\n  year={2024}\n}",
+      "screenshots": [
+        "reference_043_search.png",
+        "reference_043_cite_popup.png",
+        "reference_043_bibtex.png"
+      ],
+      "status": "FETCHED_FROM_SCHOLAR"
+    },
+    "crossref": null,
+    "arxiv": null,
+    "contexts": [
+      "We have six main limitations to our study: Only a single frozen 1.1B model was tested, so results may differ at larger scales; Teacher forcing on Datasets 1-9 may retain subtle artifacts from the datasets; The 250-question TriviaQA test set limits statistical power to separate the performance of TRU"
+    ]
+  }
+]

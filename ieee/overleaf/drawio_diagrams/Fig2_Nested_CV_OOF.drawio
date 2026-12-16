@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net" agent="draw.io">
+  <diagram id="fig2-cv" name="Figure 2 - Leak-Free Nested CV">
+    <mxGraphModel dx="878" dy="448" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="560" pageHeight="460" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;1. Outer 5-Fold GroupKFold Split (Zero Group Overlap)&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Training Fold (80%) &amp;nbsp;|&amp;nbsp; Held-Out Test Fold (20%, untouched)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="480" x="30" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="n2a" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;2a. Inner 5-Fold Group CV (ISP)&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;4 Layer Probes &lt;i&gt;l&lt;/i&gt; ∈ {10, 13, 17, 20}&lt;br&gt;Select &lt;i&gt;C&lt;/i&gt; ∈ {0.001, 0.01, 0.1}&lt;br&gt;by AUROC → Inner-OOF &lt;i&gt;z&lt;/i&gt;&lt;sub&gt;ISP&lt;/sub&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="225" x="30" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n2b" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;2b. Unsupervised Signals&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;AAS (mean, max)&lt;br&gt;EEM (mean, max)&lt;br&gt;DST (mean, max)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="225" x="285" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;3. Fit Fusion Classifier Strictly on Inner-OOF Features&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;StandardScaler + L2 Logistic Regression (&lt;i&gt;C&lt;/i&gt;&lt;sub&gt;fusion&lt;/sub&gt; = 1.0)&lt;br&gt;Prevents ISP probe-to-fusion overfitting / leakage&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="480" x="30" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;4. Refit ISP Probes on Full Train Fold → Score Held-Out Test&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Frozen weights (&lt;span&gt;&lt;i&gt;w&lt;/i&gt;&lt;/span&gt;&lt;sub&gt;&lt;i&gt;l&lt;/i&gt;&lt;/sub&gt;, &lt;i&gt;b&lt;/i&gt;&lt;sub&gt;&lt;i&gt;l&lt;/i&gt;&lt;/sub&gt;) and (&lt;span&gt;&lt;i&gt;w&lt;/i&gt;&lt;/span&gt;&lt;sub&gt;&lt;i&gt;f&lt;/i&gt;&lt;/sub&gt;, &lt;i&gt;b&lt;/i&gt;&lt;sub&gt;&lt;i&gt;f&lt;/i&gt;&lt;/sub&gt;) yield calibrated risk &lt;i&gt;r&lt;/i&gt; ∈ [0, 1]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="480" x="30" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="c1a" edge="1" parent="1" source="n1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;exitX=0.25;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;fontStyle=1" target="n2a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1b" edge="1" parent="1" source="n1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;exitX=0.75;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;fontStyle=1" target="n2b">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2a" edge="1" parent="1" source="n2a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.25;entryY=0;fontFamily=Times New Roman;fontStyle=1" target="n3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2b" edge="1" parent="1" source="n2b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.75;entryY=0;fontFamily=Times New Roman;fontStyle=1" target="n3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" edge="1" parent="1" source="n3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;fontFamily=Times New Roman;fontStyle=1" target="n4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

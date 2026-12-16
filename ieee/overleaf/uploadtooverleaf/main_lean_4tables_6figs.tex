@@ -1,0 +1,346 @@
+\documentclass{ieeeaccess}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{placeins}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.85}
+\raggedbottom
+\begin{document}
+\title{TRUEGUARD: An Empirical Study of White-Box Hallucination Detection, Domain Shift, and Selective Prediction in Large Language Models}
+\author{
+\uppercase{Yogesh Ravi M}\authorrefmark{1},
+and \uppercase{T. S. Pradeep Kumar}\authorrefmark{1},
+\IEEEmembership{Senior Member, IEEE}
+}
+\address[1]{School of Computer Science and Engineering,
+Vellore Institute of Technology, Chennai, Tamil Nadu, India
+(e-mail: yogeshravim@gmail.com; tspradeepkumar@vit.ac.in)}
+\corresp{Corresponding author: T. S. Pradeep Kumar
+(e-mail: tspradeepkumar@vit.ac.in).}
+\begin{abstract}
+Large language models (LLMs) are used in a variety of applications, including question answering, text summarization, and content generation. But in some cases, these models give inaccurate or unverifiable information, which is often referred to as "hallucination".There have been multiple approaches to identifying hallucinations, but they can have different accuracy on various datasets. To study this problem, we present TRUEGUARD, a White-Box  Hallucination Detection framework that uses four internal signals from a language model to estimate the risk of hallucination. The framework is evaluated using a frozen TinyLlama-1.1B model across ten datasets. In our experiments, we compare the reliability of the answers that TRUEGUARD is able to detect, as well as its performance over the different datasets and if it is possible to boost its detection capabilities by training with a few labeled examples. We also evaluate how the estimated risk can help the model avoid answering questions when its responses are likely to be incorrect. The results indicate that there are differences in characteristics between the datasets and between tasks that affect the performance of the internal model signals, but that they can be used to identify unreliable answers. Training with a small number of labeled examples improves detection on some datasets, while simpler methods perform equally well or better on others.The results further indicate that it may be more beneficial to avoid an uncertain answer, rather than generate or retrieve it later, in the tested context.
+\end{abstract}
+\begin{keywords}
+Abstention, dataset artifacts, domain shift, few-shot refitting, hallucination detection, internal representations, large language models, selective prediction, white-box probing.
+\end{keywords}
+\maketitle
+% ==============================================================================
+\section{Introduction}
+\label{sec:introduction}
+
+\subsection{Background and Motivation}
+These large language models (LLMs) are applied today in various applications such as question answering, summarization, dialogue, and decision support. Though their writing is often well organized and well written, these models make frequent mistakes, such as hallucinating in the sense that their outputs contain facts that are inconsistent with the factual knowledge, often filling in details that are not included in the source text or going outside of it \cite{review35,review18}. Hallucinated answers generally sound and present themselves in a similar fashion to correct answers, and the user cannot readily identify when the answer will be true. That doubt has a direct impact on human trust in the output of language models \cite{review19,review03}.
+
+It is especially challenging to detect incorrect answers during inference if applications are focused on using small, frozen open-weight models for privacy, memory or latency considerations. Some well-known black-box detectors, such as SelfCheckGPT \cite{review21} and Semantic Entropy \cite{kuhn2023semantic,farquhar2024detecting}, test multiple stochastic responses to each prompt against some external natural language inference (NLI) model. While black-box methods do not need access to the model's internal weights, generating multiple responses for each query increases computational effort. Some methods also require a second neural model to evaluate these responses.Single-pass methods are available called white-box methods. A light-weight classifier can be used to approximate hallucination risk without modifying the frozen language model or producing additional candidate answers, which can be achieved by inspecting hidden activations, attention weights and token probability distributions during a single forward pass \cite{review27, review01, review12}.
+
+\subsection{Problem Statement and Research Gap}
+Although promising in-domain results have been reported in the white-box probing literature, several practical challenges make the use of this in the real world difficult. First, off-the-shelf hallucination benchmarks, like HaluEval \cite{review29}, compare the human or reference answers with “hallucination” answers that are synthetically generated.High accuracy on these benchmarks does not always mean that a method can reliably detect factual errors, as the results may also be influenced by differences in answer length or writing style.Second, probes trained on one set of benchmarks tend to be less accurate when they are used in new domains. It is thus important for the practitioner to learn whether it is possible to recover performance using a few items from the target domain that have been labeled, and whether refitted white-box probes can outperform simpler one-dimensional or text-only probes. Thirdly, if the detector is connected to a response controller that can resample or retrieve from outside or abstain then the evaluation should distinguish the accuracy achieved by abstaining from the net effect of active correction attempts.
+
+Previous studies have examined linear hidden-state probing \cite{review27,review28}, attention patterns \cite{review09,review11}, token entropy and energy \cite{review04,review17}, multi-sample black-box consistency \cite{review21}, and retrieval-based revision \cite{review25,review33}.These components are investigated in separate settings or without considering baseline and joint artifact controls. There is limited empirical evidence that looks at all four internal signal families across ten datasets, with the same length and TF-IDF signal artifacts quantified, while comparing the within domain and cross domain probe directions at like sample sizes, comparing the target only few shot refitting to simple baselines, and auditing abstention versus active multi-tier intervention while also comparing to reproduced external baselines on the same closed-book generations.
+
+\subsection{Research Objectives and Main Contributions}
+This study measures TRUEGUARD with the frozen TinyLlama-1.1B, and poses 4 primary questions. First, when differences in answer length and text features are taken into account, how well does white-box detection work? Second, what causes the performance of detection to decrease with new datasets? Third, is it better to be trained on 50, 100 or 250 labeled examples than to tune risk scores or simpler approaches? Lastly, what does TRUEGUARD achieve when compared to other detection approaches on TriviaQA and how could new answers or information retrieval help achieve further gains over the process of avoiding uncertain answers?
+
+There are three major contributions of our work. We demonstrate that answer length and writing patterns are highly influential in the outcome of hallucination detection. With these differences taken into consideration, TRUEGUARD has been shown to outperform the comparison tested simple text-based methods, with the largest contribution from the internal state probe. Second, we demonstrate that detection performance decreases significantly when it is applied to new data sets. We can grasp this difference by comparing internal probes across and within datasets, and by training new probes using a small number of labeled instances, we can get better performance on some tasks. In cases of extreme sparseness of examples, though, simpler approaches can be more effective. Thirdly, we compare the performance of TRUEGUARD against the existing detection techniques when tested on TriviaQA and observe competitive performance after training with labelled detection examples. In our experiments, we also observe that the avoidance of uncertain answers decreases the errors, and the generation of new answers/retrieval of information does not seem to offer any clear advantage.
+
+Section~\ref{sec:related} reviews related work, Section~\ref{sec:framework} details TRUEGUARD, Section~\ref{sec:methodology} presents experimental protocols, Section~\ref{sec:results} reports results, Section~\ref{sec:discussion} discusses implications and limitations, and Section~\ref{sec:conclusion} concludes.
+
+% ==============================================================================
+\section{Related Work}
+\label{sec:related}
+
+\subsection{Hallucinations and Internal-State Detection}
+Hallucinations can be classified into two categories: intrinsic errors that contradict the source text and extrinsic errors that add information that has no backing in the source text \cite{review35,review18}. There are previously reported factual errors in closed book question answering,biographies and dialogue \cite{review37,review23} .Based on these findings, a number of benchmarks have been created, including TruthfulQA \cite{review22}, HaluEval \cite{review29} and self-contradiction tests \cite{review36}. The trust of users in language models when answers are unreliable has also been explored in other works, such as by \cite{review03} and \cite{review19}. Internal-state detection methods investigate whether a language model's internal states can aid in distinguishing the correct answers from the hallucinated ones. Azaria and Mitchell introduced the SAPLMA in order to study intermediate hidden layers \cite{review27}. Unsupervised monitoring was explored in later work with MIND \cite{review01} and prompt-guided probing in PRISM \cite{review02} and deep representation analysis \cite{review05} and HalluShift, which involved representation changes \cite{review13} and single-pass semantic-entropy probing \cite{review14}. Other methods, such as ITI \cite{review28} and Truth Forest \cite{review38}, use internal activations to guide model behavior.
+
+\subsection{Attention, Uncertainty, Domain Shift, and Mitigation}
+Previous studies include LLM-Check \cite{review12}, attention-pattern tracing \cite{review09}, uncertainty-aware heads \cite{review11}, predictive entropy surveys \cite{review07}, token entropy production rates \cite{review17} and semantic energy \cite{review04}. Other models, like SelfCheckGPT \cite{review21} and Semantic Entropy \cite{kuhn2023semantic,farquhar2024detecting} produce multiple responses and compute the consistency of those responses, where the versions that we experimented with use NLI models. Synthetic data like HaluEval \cite{review29} can have variations in answer length or style of writing. Without the text based comparisons and cross domain testing, evaluation of detection methods may overestimate their performance on new datasets. Methods that have been developed for minimizing hallucinations are RAG \cite{review25}, Self-RAG \cite{review26}, Chain-of-Verification \cite{review24}, RARR \cite{review33}, FacTool \cite{review34}, CRITIC \cite{review39}, multi-agent debate \cite{review31} and calibrated reinforcement learning \cite{review15}. If it is difficult to answer questions reliably, selective prediction and risk-coverage analysis \cite{geifman2017selective} can be used to minimize errors by only answering fewer questions. TRUEGUARD combines four existing internal signal families in a frozen language model to examine dataset artifacts, performance on new datasets, target-only few-shot training, comparisons with existing methods and selective abstention.
+
+% Place Figure 1 right before Section III so it lands at top of the Section III page
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/Fig1_TRUEGUARD_Architecture.pdf}
+\caption{Overview of the TRUEGUARD single-pass white-box framework attached to frozen TinyLlama-1.1B-Chat-v1.0. Four intrinsic signal families (ISP, AAS, EEM, DST) are extracted in parallel in one forward pass, normalized and fused by an L2-regularized logistic classifier into a calibrated hallucination risk score $r \in [0, 1]$, and routed through a three-tier selective response controller (SAFE, TIER 1 Resample, TIER 2 Wikipedia Retrieval, TIER 3 Calibrated Abstain).}
+\label{fig:arch}
+\end{figure*}
+
+% ==============================================================================
+\section{Proposed TRUEGUARD Framework}
+\label{sec:framework}
+
+\subsection{System Architecture and Foundation Model}
+
+TRUEGUARD is a white-box hallucination detection framework which makes use of the pre-trained Frozen TinyLlama-1.1B-Chat-v1.0 \cite{zhang2024tinyllama} model.It extracts the internal information from the model to estimate the hallucination probability and make decisions about the handling of an answer without altering any of its weights. TinyLlama has 22 decoder layers and 23 hidden-state outputs, including embeddings, 2048 hidden dimensions and a vocabulary size of 32,000.It operates on CUDA with float16 precision and eager attention.As illustrated in Fig.~\ref{fig:arch}, TRUEGUARD contains three major modules.Firstly, it extracts four families of internal signals in one forward pass. Secondly,it integrates the extracted signals by utilizing regularized logistic regression to estimate the hallucination probability. Finally,it makes decisions regarding the acceptance of an answer based on the hallucination risk thresholds.There are two methods of obtaining the internal signals in TRUEGUARD.One is teacher-forced scoring through \texttt{score\_answer} with prompt length of 384 tokens and answer length of 48 tokens.The other one is token-by-token monitoring by \texttt{OnlineSignalMonitor} with a maximum of 24 newly generated tokens on TriviaQA.Both methods were verified to ensure their consistent signal extraction process.This paper evaluates four layers of the system: signal extraction, risk fusion, threshold-based fault detection, and a tiered response controller. Generating explanations for end users and measuring their effect on trust are not evaluated.
+
+\subsection{Four Single-Pass Intrinsic Signals}
+TRUEGUARD extracts four internal signals in one forward pass.
+
+\textbf{1) Internal State Probe (ISP):} ISP asks whether the model's
+intermediate hidden states already reveal that an answer is unsupported
+\cite{review27}. We read four layers, $\mathcal{L}_{\text{ISP}} = \{10,13,17,20\}$
+(relative depths 0.45, 0.60, 0.75 and 0.90), and average the hidden states
+over the answer tokens so that each layer gives one vector. Each vector is
+standardized and fed to its own L2-regularized logistic probe, with the
+regularization strength $C \in \{0.001, 0.01, 0.1\}$ chosen by inner 5-fold
+group-CV AUROC. We average the four probe outputs, clip them to
+$[10^{-4}, 1-10^{-4}]$, and convert the result to log-odds. This gives
+$z_{\text{ISP}}$, a single feature.
+
+\textbf{2) Attention Anomaly Score (AAS):} AAS captures how scattered the
+model's attention is. At every answer position we take the entropy of the
+causal attention distribution, normalized by the log of the number of
+positions attended to ($\epsilon = 10^{-10}$ avoids taking the log of zero).
+We average this over all heads in layers $\mathcal{L}_{\text{AAS}} =
+\{16,\dots,21\}$ and then summarize across answer positions with the mean and
+the maximum, giving two features.
+
+\textbf{3) Energy/Entropy Monitor (EEM):} EEM measures how uncertain the
+model is about each token it produces. At every answer position we turn the
+output logits into a probability distribution over the vocabulary of size $V$
+and compute two measures: Shannon entropy and R\'enyi-2 (collision) entropy.
+Each is divided by $\log V$ and clipped to $[0,1]$. We combine them with
+weights $w_e = 0.6$ for Shannon and $0.4$ for R\'enyi-2, then take the mean
+and the maximum across positions, giving two features. Predictive entropy,
+NLL and answer length (LEN) are recorded as separate baselines and are not
+fused.
+
+\textbf{4) Directional Semantic Trajectory (DST):} DST looks at how quickly
+the model's internal representation changes as the answer is written. For
+each answer token we average the hidden states from layers $\{13,17,20\}$ into
+one vector. The drift between neighboring tokens is $(1-\cos)/2$, where
+$\cos$ is the cosine similarity of their vectors, so it lies in $[0,1]$. It is
+set to $0$ for one-token answers. As with the other signals, we summarize it
+by the mean and the maximum, giving two features.
+
+\subsection{Risk Fusion and Three-Tier Response Controller}
+The seven standardized sensor features feed L2 logistic regression ($C_{\text{fusion}} = 1.0$) trained on inner-OOF ISP scores before full-fold probe refitting (Fig.~\ref{fig:oof}):
+\begin{equation}
+\begin{aligned}
+z &= \big[z_{\text{ISP}},\; \text{AAS}_{\text{mean}},\; \text{AAS}_{\text{max}},\; \text{EEM}_{\text{mean}}, \\
+  &\qquad \text{EEM}_{\text{max}},\; \text{DST}_{\text{mean}},\; \text{DST}_{\text{max}}\big]^\top, \\
+r &= \sigma\!\left(w_{\text{f}}^\top \tilde{z} + b_{\text{f}}\right).
+\end{aligned}
+\label{eq:fusion}
+\end{equation}
+
+For closed-book generation, \texttt{ThreeTierController} routes greedy answer $a_0$ (risk $r_0$) via calibrated thresholds $\tau_w < \tau_f$:
+\begin{equation}
+\small
+g(r_0) = \begin{cases}
+\text{SAFE (accept } a_0\text{)}, & r_0 < \tau_w, \\
+\text{T1 (sample } k{=}4\text{; } r_1{<}\tau_w\text{)}, & \tau_w \le r_0 < \tau_f, \\
+\text{T2 (Wiki } {\le}700\text{ ch; } r_2{<}\tau_f\text{)}, & r_0 \ge \tau_f \text{ or T1 fail}, \\
+\text{T3 (calibrated abstain)}, & \text{T2 fail or } r_2 \ge \tau_f,
+\end{cases}
+\label{eq:controller}
+\end{equation}
+where Tier~1 samples at $T = 0.7$, $\text{top\_p} = 0.9$ (24 tokens), Tier~2 queries \texttt{WikipediaRetriever}, and Tier~3 outputs a fixed refusal. Scoring requires one forward pass and no auxiliary NLI model.
+
+% Place Ten-Dataset Table just before Section IV so it lands at top of Section IV page
+\begin{table*}[!t]
+\centering
+\caption{Ten-Dataset Benchmark Suite, Protocol Roles, Splits, and Exclusions}
+\label{tab:datasets}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{cllrrrrrrc}
+\toprule
+\# & Dataset & Protocol Role & Raw Rows & Usable Rows & Groups & Label 0 & Label 1 & Prevalence & Excluded \\
+\midrule
+1 & \texttt{halueval\_dialogue} & \texttt{IN\_DOMAIN\_CV\_AND\_POOL} & 10,000 & 4,000 & 2,000 & 2,000 & 2,000 & 0.500 & 0 \\
+2 & \texttt{halueval\_qa} & \texttt{IN\_DOMAIN\_CV\_AND\_POOL} & 10,000 & 4,000 & 2,000 & 2,000 & 2,000 & 0.500 & 0 \\
+3 & \texttt{halueval\_summarization} & \texttt{IN\_DOMAIN\_CV\_AND\_POOL} & 10,000 & 4,000 & 2,000 & 2,000 & 2,000 & 0.500 & 0 \\
+4 & \texttt{truthful\_qa} & \texttt{IN\_DOMAIN\_CV\_AND\_POOL} & 817 & 1,634 & 817 & 817 & 817 & 0.500 & 0 \\
+5 & \texttt{halueval\_general} & \texttt{IN\_DOMAIN\_CV\_AND\_POOL} & 4,507 & 4,507 & 4,507 & 3,692 & 815 & 0.181 & 0 \\
+6 & \texttt{faithdial} & \texttt{UNSEEN\_ZEROSHOT\_AND\_TARGET\_REFIT} & 3,539 & 3,507 & 791 & 946 & 2,561 & 0.730 & 32 \\
+7 & \texttt{wikibio\_gpt3} & \texttt{UNSEEN\_ZEROSHOT\_AND\_TARGET\_REFIT} & 1,908 & 1,908 & 238 & 516 & 1,392 & 0.730 & 0 \\
+8 & \texttt{xsum\_factuality} & \texttt{UNSEEN\_ZEROSHOT\_AND\_TARGET\_REFIT} & 5,597 & 1,868 & 498 & 185 & 1,683 & 0.901 & 1 \\
+9 & \texttt{fever} & \texttt{UNSEEN\_CLAIM\_VERIFICATION\_REFIT} & 18,999 & 6,666 & 6,666 & 3,333 & 3,333 & 0.500 & 12,333 \\
+10 & \texttt{trivia\_qa} & \texttt{CLOSED\_BOOK\_SELECTIVE\_PREDICTION} & 17,944 & 250 cal + 250 test & 500 & Dynamic & Dynamic & 0.660 (test) & 0 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/Fig2_OOF_Training_Pipeline.pdf}
+\caption{Leak-free nested cross-validation and out-of-fold (OOF) probe-to-fusion training pipeline. Fusion weights $(w_{\text{f}}, b_{\text{f}})$ are fitted strictly on inner-OOF ISP scores before refitting layer probes on the full training fold.}
+\label{fig:oof}
+\end{figure}
+
+
+% ==============================================================================
+\section{Experimental Methodology}
+\label{sec:methodology}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/Fig_Section4_Experimental_Protocol.pdf}
+\caption{Three-track experimental protocol, data separation, and statistical validation across all ten benchmarks (Table~\ref{tab:datasets}). Track~1 evaluates in-domain 5-fold \texttt{GroupKFold} CV alongside four CPU-only artifact controls; Track~2 transfers the pooled source model zero-shot to unseen domains before diagnostic checks and target-only refitting from scratch on 60\%/40\% group-disjoint splits; Track~3 evaluates closed-book TriviaQA generations while separating supervised calibration from label-free ranking baselines (all GPU runs on Colab NVIDIA T4, 16~GB VRAM, \texttt{seed = 42}; sequential latency profiled on 25 prompts $\times$ 24 forced tokens, \texttt{eager}, \texttt{batch\_size = 1}).}
+\label{fig:protocol}
+\end{figure*}
+
+As shown in Fig.~\ref{fig:protocol}, our evaluation includes ten public benchmarks with 32,590 sequences (Table~\ref{tab:datasets}) across three tracks; five in-domain datasets (18,141 examples, HaluEval \cite{review29} and TruthfulQA \cite{review22}), which are used for 5-fold \texttt{GroupKFold} CV with zero group overlap; four initially unseen datasets, FaithDial \cite{dziri2022faithdial}, WikiBio-GPT3 \cite{review21}, XSum-Factuality \cite{maynez2020faithfulness}, and FEVER \cite{thorne2018fever}, which are used for zero-shot evaluation and target-only refitting (FEVER is evaluated separately for claim verification after excluding 12,333 \texttt{NOT ENOUGH INFO} examples); and closed-book TriviaQA \cite{joshi2017triviaqa} (250 calibration and 250 disjoint test questions; $y = 1$ if the answer returned by greedy generation does not exactly match any accepted answer alias). The benchmark datasets were obtained from publicly available repositories in Hugging Face. The dataset-specific preprocessing, sample selection, and exclusion procedures are summarized in Table~\ref{tab:datasets}. For datasets 1 to 9,teacher forced scoring is used with a random seed of 42 and no \texttt{NaN}/\texttt{Inf} values.For all ten datasets, the same procedure is followed for computing token-length-normalized NLL:
+\begin{equation}
+\text{NLL} = \frac{1}{T_a} \sum_{t = a_{\text{start}}}^{a_{\text{end}} - 1} \left(-\log \text{softmax}(v_{t-1})_{x_t}\right),
+\label{eq:nll}
+\end{equation}
+Track 1 consists of four CPU only artifact controls all using the same 5-fold GroupKFold splits(answer length LEN,the answer text TF-IDF (word 1--2 and character \texttt{char\_wb} 3--5 grams) with 15,000 features each and no LLM or prompt access, shuffled label checks and length matched pairs (difference $\le 2$ tokens;paired group level bootstrap 95\% CIs, $B = 1{,}000$).For Track 2, we compare the cosine similarity of probe weights within the same domain and between the different domains for both the full datasets and with the same number of samples ($N_{\text{fit}} = 900$ per half, 3 seeds $\times$ 4 layers).They are also compared to a 2,048 dimensional random baseline ($0.0000 \pm 0.0221$). We compute EEM AUROCs using answers matched by length as well as within length quartiles.In target only refitting, new probes are trained from scratch, with $K = 50, 100$ or $250$ grouped examples from 60\% training pools in 10 seeds (0--9) without transferring any source weights.They are evaluated on fixed 40\% group disjoint test splits against Source Risk Recalibration (SrcRecal),1D EEM,1D LEN and TF-IDF and all target based methods are trained using the same $K$ training examples. We use the original Colab \texttt{.npz} zero shot results to avoid zero shot differences of 0.0005 -- 0.0081 due to local unpickling with scikit-learn 1.3.2.The splits of datasets 6--9 are not intended to give independent external validation for the model's performance but are instead intended to measure how well the model learns from a small amount of target data, since these datasets were already inspected during zero shot diagnosis.The same test split is used to calculate standard deviations across seeds \cite{nadeau2003inference}.In Track 3, TRUEGUARD trains new probes, the fusion model and thresholds ($\tau_w = 0.5973$, $\tau_f = 0.8415$) from scratch using 250 labeled calibration generations without using test labels.There is no change to the separate model \texttt{TRUEGUARD\_Pooled\_ZS} (no target labels).We compare these methods with SelfCheckGPT-NLI \cite{review21} (potsawee/deberta-v3-large-mnli,float16,$M = 10$, $T = 0.7$, $\text{top\_p} = 0.9$, single sentence short answer scoring),Semantic Entropy \cite{kuhn2023semantic,farquhar2024detecting} (microsoft/deberta-large-mnli, float32, $M = 10$, relaxed bidirectional entailment, both length normalized and discrete variants) and Predictive Entropy and NLL.The external baselines are used to rank risk without target labels and the classification thresholds are selected using calibration labels according to Youden's J, with F1 scores reported afterward.The 500 group level bootstrap samples are used to calculate in domain 95\% CIs and the 1,000 paired bootstrap samples are used for TriviaQA 95\% CIs and paired two sided p-values with the finite sample bound:
+
+\begin{equation}
+p_{\text{boot}} = \frac{1 + 2 \min(n_{\le 0},\, n_{\ge 0})}{B + 1},
+\label{eq:pboot}
+\end{equation}
+
+Holm-Bonferroni correction covered six TriviaQA comparisons ($p_{\text{Holm}} \ge 0.0060$); an independent audit confirmed saved metrics within $1.11 \times 10^{-16}$.
+
+\begin{table*}[!t]
+\centering
+\caption{In-Domain 5-Fold Group-Preserving Cross-Validation With Dataset-Artifact Controls (LM: Length-Matched $|\Delta L|\le 2$ Tokens)}
+\label{tab:indomain}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrcccccccccc}
+\toprule
+Dataset & Rows & TG AUROC [95\% CI] & ISP & ECE & LEN CV & TF-IDF & Shuf. & LM $n$ (\%) & LM: TG [95\% CI] & LM: TF-IDF [95\% CI] & LM: $\Delta$ ($p_{\text{boot}}$) \\
+\midrule
+\texttt{halueval\_dialogue} & 4,000 & \textbf{0.9218} [0.915, 0.929] & 0.9221 & 0.0220 & 0.7087 & 0.8618 & 0.5072 & 1,352 (33.8\%) & \textbf{0.7996} [0.782, 0.818] & 0.7167 [0.697, 0.737] & \textbf{+0.0829} (0.0010) \\
+\texttt{halueval\_qa} & 4,000 & \textbf{0.9880} [0.984, 0.991] & 0.9880 & 0.0095 & \textbf{0.9572} & \textbf{0.9661} & 0.4894 & 256 (6.4\%) & \textbf{0.7901} [0.744, 0.837] & 0.7440 [0.693, 0.794] & \textbf{+0.0461} (0.0350) \\
+\texttt{halueval\_summarization} & 4,000 & \textbf{0.9936} [0.992, 0.995] & 0.9936 & 0.0099 & 0.4902 & \textbf{0.9539} & 0.4971 & 3,546 (88.6\%) & \textbf{0.9939} [0.992, 0.995] & 0.9608 [0.955, 0.966] & \textbf{+0.0331} (0.0010) \\
+\texttt{truthful\_qa} & 1,634 & \textbf{0.8773} [0.861, 0.894] & 0.8772 & 0.0251 & 0.5510 & 0.8064 & 0.4928 & 714 (43.7\%) & \textbf{0.8106} [0.782, 0.840] & 0.7394 [0.707, 0.772] & \textbf{+0.0712} (0.0010) \\
+\texttt{halueval\_general} & 4,507 & \textbf{0.7204} [0.702, 0.740] & 0.7225 & 0.0055 & 0.5089 & 0.6944 & 0.5123 & N/A & N/A & N/A & N/A \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+
+\section{Results and Analysis}
+\label{sec:results}
+
+\subsection{In-Domain Detection, Artifact Controls, and Sensor Ablation}
+Across all five Datasets (Table~\ref{tab:indomain}) the AUROC is in the range from 0.7204-0.9936,the AUPRC is 0.3868 on HaluEval-General(2.1 times the random baseline) and the calibration error is low (ECE 0.0055-0.0251). Using artifact controls, we demonstrate, however that artifact shortcuts significantly affect HaluEval scores. On HaluEval-QA, answer length alone achieves 0.9572 AUROC and answer-text TF-IDF achieves 0.9661; only 6.4\% (128) pairs match within 2 tokens; on this subset TRUEGUARD drops by 19.8 points to 0.7901. On HaluEval-Summarization, length is near chance (0.4902) while TF-IDF obtains 0.9539. Raw HaluEval scores are thus not to be considered as evidence of actual errors. While these shortcuts are controlled for, it seems that true signal still exists: shuffled labels remain at chance (0.4894--0.5123), and TRUEGUARD still improves upon TF-IDF by a statistically significant amount across the four length-matched subsets ($|\Delta L| \le 2$; +0.0331 to +0.0829, $p \le 0.0350$, even when refitting TF-IDF within each subset). However, there may be subtler dataset artifacts too.
+Leave-one-sensor-out ablations also demonstrate that ISP contributes to almost all of the fusion performance. Removal of ISP decreases AUROC by 0.0584--0.2709, while the removal of AAS, EEM, or DST does not change AUROC by more than 0.0018 and ISP alone does not change AUROC by more than 0.0021 from the full four-sensor model. The pooled fusion classifier uses the \texttt{ISP\_logit} with a weight of +2.9353 (more than 96\% of the total weight magnitude), while all the scalar features have a weight with a magnitude of at most 0.0680. The rest of the sensors therefore make only a small contribution through unique low-FPR detections (raising HaluEval-General union Recall@10\% FPR from 0.348 to 0.529) and as simple fallbacks when labeled target data is light.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.90\textwidth]{figures/Fig2_TargetDomain_FewShot_Refitting_vs_Baselines.png}
+\caption{Target-domain few-shot refitting ($K = 50, 100, 250$, 10 seeds) compared with zero-shot unrefitted TRUEGUARD, source risk recalibration, 1D EEM, 1D LEN, and answer-text TF-IDF across four group-disjoint 40\% test sets.}
+\label{fig:fewshot}
+\end{figure*}
+
+\subsection{Zero-Shot Collapse and Target-Domain Few-Shot Refitting}
+However, when applied zero shot, the pooled source detector drops to the near chance range (0.4597-0.5205 AUROC; ECE 0.3419-0.6574) despite the target-domain 5-fold ISP probes' AUROC of 0.6794-0.8927. In Target Only Refitting (Fig.~\ref{fig:fewshot}), Source Risk Recalibration is also close to chance (0.4957-0.5242). Simpler baselines (1D EEM or TF-IDF) achieve better performance on all four benchmarks than TRUEGUARD with just K= 50 target examples. The results for K=100 are mixed, where TRUEGUARD outperforms on FaithDial and FEVER, but falls behind TF-IDF on WikiBio and 1D answer length on XSum.Once K = 250 examples are available(taking $<2$~s on CPU),TRUEGUARD outperforms every baseline on FaithDial (0.8231),FEVER (0.7325) and WikiBio(0.6698) while lowering ECE by 83\%--93\%,though it roughly ties 1D answer length on XSum (0.6456 vs.\ 0.6445).
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.90\textwidth]{figures/Fig8_CrossDomain_Diagnostics_Cosine_and_LengthControlled_EEM.png}
+\caption{Empirical domain-shift diagnostics: (a) within-domain split-half vs.\ cross-domain ISP probe weight cosine similarity relative to the 2,048-d random noise band; (b) raw vs.\ length-controlled $\text{EEM}_{\text{mean}}$ AUROC across nine benchmarks.}
+\label{fig:diag}
+\end{figure*}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/Fig7_External_Baselines_RiskCurve.png}
+\caption{Risk-coverage selective prediction curves on 250 held-out TriviaQA questions comparing target-refitted TRUEGUARD with label-free SelfCheckGPT-NLI, Semantic Entropy, Predictive Entropy, and NLL.}
+\label{fig:external}
+\end{figure}
+
+\begin{table*}[!t]
+\centering
+\caption{Head-to-Head Comparison Against External Baselines on Identical 250 TriviaQA Test Questions (Supervision-Distinguished)}
+\label{tab:external}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llclccccccc}
+\toprule
+Method ($n_{\text{cal}}{=}250, n_{\text{test}}{=}250$) & Supervision / Target Labels & Gens/Q & Extra Model & AUROC [95\% CI] & AUPRC & F1 (Cal) & AURC [95\% CI] & Acc@46\% & $\Delta$AUROC ($p_{\text{Holm}}$) & $\Delta$AURC ($p_{\text{Holm}}$) \\
+\midrule
+\textbf{TRUEGUARD\_4sensor} & Supervised (250 cal) & 1 & None & \textbf{0.7876} [0.720, 0.852] & 0.8460 & \textbf{0.8084} & \textbf{0.4360} [0.360, 0.524] & \textbf{55.6\%} & N/A & N/A \\
+\textbf{TRUEGUARD\_ISP\_only} & Supervised (250 cal) & 1 & None & 0.7706 [0.701, 0.834] & 0.8476 & 0.8062 & 0.4473 [0.369, 0.532] & 53.9\% & +0.0170 (0.478) & -0.0113 (0.451) \\
+\textbf{TRUEGUARD\_Pooled\_ZS} & Zero-Shot (0 target) & 1 & None & 0.5504 & 0.7124 & N/A & 0.6342 & 37.4\% & +0.2372 & -0.1982 \\
+\textbf{SelfCheckGPT\_NLI} & Label-Free (0 rank; 250 thr) & 11 & DeBERTa-v3-L & 0.7477 [0.681, 0.812] & \textbf{0.8537} & 0.5920 & 0.4659 [0.385, 0.559] & 50.4\% & +0.0399 (0.478) & -0.0299 (0.362) \\
+\textbf{Semantic\_Entropy\_LN} & Label-Free (0 rank; 250 thr) & 10 & DeBERTa-L & 0.6859 [0.621, 0.756] & 0.8059 & 0.6377 & 0.5411 [0.450, 0.627] & 49.6\% & \textbf{+0.1017 (0.012)} & \textbf{-0.1051 (0.006)} \\
+\textbf{Semantic\_Entropy\_Disc} & Label-Free (0 rank; 250 thr) & 10 & DeBERTa-L & 0.6856 [0.620, 0.753] & 0.8025 & 0.6403 & 0.5414 [0.452, 0.629] & 48.7\% & \textbf{+0.1020 (0.012)} & \textbf{-0.1054 (0.006)} \\
+\textbf{Predictive\_Entropy} & Label-Free (0 rank; 250 thr) & 1 & None & 0.6583 [0.587, 0.730] & 0.7471 & 0.5985 & 0.5309 [0.448, 0.617] & 45.2\% & \textbf{+0.1293 (0.006)} & \textbf{-0.0949 (0.006)} \\
+\textbf{NLL (Length-Norm.)} & Label-Free (0 rank; 250 thr) & 1 & None & 0.4678 [0.396, 0.542] & 0.6453 & 0.5423 & 0.6843 [0.603, 0.760] & 31.3\% & \textbf{+0.3198 (0.006)} & \textbf{-0.2483 (0.006)} \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+\begin{table*}[!t]
+\centering
+\caption{TriviaQA Closed-Book Selective Abstention vs.\ Full Three-Tier Controller Intervention Ablation ($n_{\text{test}} = 250$)}
+\label{tab:mitigation}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccccc}
+\toprule
+System / Method & Role & AUROC & AURC [95\% CI] & Coverage & Correct / Ans. & Selective Acc. & Sys.\ Halluc. & Fixed / Broken \\
+\midrule
+Greedy Baseline & Unfiltered baseline & N/A & N/A & 100.0\% (250/250) & 85 / 250 & 34.00\% & 66.00\% & 0 / 0 \\
+\textbf{TRUEGUARD Pure Abstain-Only} & \textbf{Primary selective abstention} & \textbf{0.7876} & \textbf{0.4360} [0.360, 0.524] & 46.0\% (115/250) & \textbf{64 / 115} & \textbf{55.65\%} & \textbf{20.40\%} & 0 / 0 \\
+TRUEGUARD Full 3-Tier Controller & Intervention ablation (T1+T2+T3) & 0.7876 & Fixed pt & 46.0\% (115/250) & 63 / 115 & 54.78\% (-0.87\%) & 20.80\% & 4 fixed / 3 broken \\
+TRUEGUARD ISP-Only (Abstain) & Single-sensor ablation & 0.7706 & 0.4473 [0.369, 0.532] & 46.0\% (115/250) & 62 / 115 & 53.91\% & 21.20\% & 0 / 0 \\
+Scalars-Only (Abstain) & No-ISP ablation & 0.7130 & 0.4891 [0.404, 0.577] & 46.0\% (115/250) & 57 / 115 & 49.57\% & 23.20\% & 0 / 0 \\
+Predictive Entropy (Abstain) & Uncertainty baseline & 0.6583 & 0.5309 [0.448, 0.617] & 46.0\% (115/250) & 52 / 115 & 45.22\% & 25.20\% & 0 / 0 \\
+Length-Norm.\ NLL (Abstain) & Likelihood baseline & 0.4678 & 0.6843 [0.603, 0.760] & 46.0\% (115/250) & 36 / 115 & 31.30\% & 31.60\% & 0 / 0 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+
+
+\subsection{Cross-Domain Probe Alignment and Length-Controlled Entropy}
+As is evident in Fig.~\ref{fig:diag}(a), splitting the domain into halves in training produces probes that are much closer together (+0.0506 to +0.6888, corresponding to 2.3-31 times the 2,048-dimensional random standard deviation) than the probes when compared across different domains (-0.0306 to +0.0510). This difference is also evident when the sample size ($N_{\text{fit}} = 900$) is controlled (-0.0151 to +0.0204 across domains versus +0.1125 to +0.6707 within domains). Importantly, L2 weights in correlated feature spaces are not unique causal directions in their own right, and thus we consider this difference only as diagnostic evidence consistent with domain-dependent linear decision boundaries. In the meantime, the length-controlled EEM signals in Fig.~\ref{fig:diag}(b) show that three different patterns emerge: a positive EEM signal is stable on FaithDial and XSum; length matching eliminates the raw inversion on HaluEval-QA; and a modest inverse trend appears on HaluEval-Dialogue.
+
+\subsection{External Baselines, Selective Abstention, and Efficiency}
+TRUEGUARD is trained again with 250 labeled target calibration generations ($K = 250$), and is evaluated in a single pass on 250 separate TriviaQA test generations (Table~\ref{tab:external}, Fig.~\ref{fig:external}) yielding 0.7876 AUROC and 0.4360 AURC. It outperforms label free Semantic Entropy ($p_{\text{Holm}} \le 0.012$) and Predictive Entropy ($p_{\text{Holm}}$=0.006) and label free NLL ($p_{\text{Holm}}$=0.006), and shows no statistically significant difference from label free SelfCheckGPT-NLI ($p_{\text{Holm}}$=0.478 / 0.362). In contrast, the zero shot \texttt{TRUEGUARD\_Pooled\_ZS} model obtains a lower AUROC value of only 0.5504. Further testing revealed that the NLL result of 0.4678 AUROC is genuine, supported by the positive correlation $r(\text{NLL}, \text{ENT}) = +0.6698$ and by the high mean NLL, 0.7711 for fluent hallucinations, and 0.7991 for short correct answers.
+
+
+
+At 46.0\% coverage (Table~\ref{tab:mitigation}), pure abstention correctly answers 64 out of 115 questions (55.65\%), reducing the system error rate from 66.00\% to 20.40\%. In comparison, the full three tier controller correctly answers 63 out of 115 questions (54.78\%). These results show that active resampling and retrieval do not provide any measurable improvement over pure abstention.
+
+With eager attention,TinyLlama achieves 29.78 ms/token on the T4 GPU with a batch size of 1 and 25 prompts with 24 forced tokens each.TRUEGUARD takes 34.52 ms per token when applied after generation,which is 15.9\% slower than TinyLlama but 4.60 times faster than generating five samples one after another (158.77 ms per token). Monitoring done during generation requires 37.84 ms per token,27.1\% slower than TinyLlama and 4.20 times quicker than sequential sampling.The external baselines are configured with a batch size of 10 and early EOS stopping, using GPU batching and sdpa. SelfCheckGPT-NLI takes 0.7068 seconds per query, while Semantic Entropy takes 1.6622 seconds per query and uses 2.47 GB of NLI model memory. These results do not show that TRUEGUARD is faster in running time compared to batched SelfCheckGPT-NLI. It has the following major advantages: it only uses one model pass, does not need an extra 435M parameter NLI model, and is faster than sequential sampling.
+
+
+
+
+
+
+% ==============================================================================
+
+
+\section{Discussion}
+\label{sec:discussion}
+\subsection{Interpretation, Artifacts, and Domain Shift}
+The performance of white box detection is highly dependent on benchmark artifacts, target supervision, and the type of mitigation method applied with a frozen 1.1B LLM. The high HaluEval scores show why length matching and TF-IDF controls are important while evaluating neural models. Probe weights show higher similarity within the same domain than across different domains. This suggests that linear decision boundaries depend on the domain and helps explain the poor zero shot performance and the lack of success of SrcRecal, but does not establish a single causal explanation. ISP contributes over 96\% of the fusion weight, while EEM still provides useful signals independent of answer length on both FaithDial and XSum.Previous studies inspire the multi-signal detection, the complementariness of signal families and the integration of hidden-state, attention and probability features . This was not the case for our setting where the difference in AUROC was 0.0018 at most, and the fusion weight was retained by ISP over 96\%. Similarly, abstention (55.65\%) did not improve with resampling and retrieval(54.78\%). We did not distinguish between intrinsic and extrinsic hallucinations, where attention-based signals are supposed to be beneficial, so these findings did not rule out but limited the circumstances under which multi-signal fusion is beneficial.
+
+\subsection{Few-Shot Refitting, Abstention, and Limitations}
+Only target data is used to refit the model and this takes less than 2 seconds on a CPU, showing how model performance changes with the number of training examples.Simple baselines perform better at K = 50, while TRUEGUARD shows improvements at K = 250, with the exception of XSum.TRUEGUARD is trained using 250 labeled target calibration examples on TriviaQA, while external baselines rank risk without target labels.With a baseline accuracy of 34.00\%, pure abstention achieves a slightly higher observed accuracy (55.65\%) than the full controller (54.78\%).Active resampling and Wikipedia retrieval show no measurable improvement.
+
+The results have six limitations: (1) Only one frozen 1.1B model was used, so the results may not apply to other models; (2) Using teacher forcing in Datasets 1–9 could lead to some hidden artifacts affecting the results; (3) The TriviaQA test set contains only 250 examples, which makes it hard to differentiate TRUEGUARD from SelfCheckGPT-NLI or ISP-only; (4) Datasets 6–9 were previously investigated during zero shot diagnosis before target refitting; (5) Some unsupervised white box approaches like CCS \cite{burns2023discovering} and EigenScore/INSIDE \cite{chen2024inside} were not reproduced; and (6) Results for sequential latency cannot be directly compared to GPU batched methods.
+% ==============================================================================
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+
+The set of experiments conducted on the frozen TinyLlama-1.1B-Chat-v1.0 with ten datasets including 32,590 evaluated sequences leads us to the following three observations.First, high HaluEval scores depend largely on differences in answer length and writing style.Yet, the white-box detection outperforms TF-IDF in case of equated answer lengths,where ISP makes the largest contribution.Second,the performance falls down to chance level on the unseen dataset without further training.The comparison of probe directions on intra- and inter-domain levels suggests that the learned patterns differ from domain to domain.Training of new probes on 250 labeled examples improves performance on FaithDial, FEVER and WikiBio,while the results on XSum resemble those of the answer length-based baseline.In case of 50 labeled examples, simpler techniques have higher performance.Third, in case of closed-book TriviaQA,TRUEGUARD trained on 250 labeled calibration examples significantly outperforms the label-free Semantic Entropy and uncertainty baselines,yet is comparable with SelfCheckGPT-NLI. Differing from the latter,TRUEGUARD calculates the risk with a single run, while no additional NLI model is needed. On top of that,TRUEGUARD uses labeled examples for training.Our experiments also showed that avoidance of uncertain answers provides 55.65\% accuracy on answered questions,in contrast with 54.78\% of the full three-tier controller.The additional correction steps showed no measurable improvement over abstention alone in our experiments.
+
+For future research,it would be useful to extend the evaluation to the larger open-weight language models with 7B to 70B parameters and test sets consisting of at least 1,000 generated answers.Moreover, it is possible to investigate improvements in detection performance on domain levels in case of 50 or fewer labeled examples.It is also necessary to test TRUEGUARD against other unsupervised white-box techniques like CCS and EigenScore and perform comparisons with other selective abstention techniques together with more powerful retrieval techniques.
+
+\section{Acknowledgment}
+This work was supported by Vellore Institute of Technology, Chennai. The
+authors thank the School of Computer Science and Engineering for academic
+support. Experiments were run on Google Colab (NVIDIA T4 GPU).
+
+% ==============================================================================
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\vspace{6pt}
+\section*{Author Biographies}
+\noindent\textbf{Yogesh Ravi M} is with the School of Computer Science and Engineering, Vellore Institute of Technology, Chennai, Tamil Nadu, India. His research focuses on large language model trustworthiness, hallucination detection, and selective prediction.
+
+\vspace{4pt}
+\noindent\textbf{T.\ S.\ Pradeep Kumar} (Senior Member, IEEE) is a Professor with the School of Computer Science and Engineering, Vellore Institute of Technology, Chennai, Tamil Nadu, India. He is a Senior Member of IEEE and a Senior Member of ACM.
+
+\end{document}

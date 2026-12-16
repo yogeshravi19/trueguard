@@ -1,0 +1,43 @@
+method_key,method_label,aurc,coverage_pct,selective_accuracy_pct
+tg_4sensor,TRUEGUARD 4-Sensor,0.436000,100.0,34.0000
+tg_4sensor,TRUEGUARD 4-Sensor,0.436000,90.0,36.0000
+tg_4sensor,TRUEGUARD 4-Sensor,0.436000,80.0,38.5000
+tg_4sensor,TRUEGUARD 4-Sensor,0.436000,70.0,43.4286
+tg_4sensor,TRUEGUARD 4-Sensor,0.436000,60.0,48.0000
+tg_4sensor,TRUEGUARD 4-Sensor,0.436000,50.0,54.4000
+tg_4sensor,TRUEGUARD 4-Sensor,0.436000,46.0,55.6522
+tg_isp,TRUEGUARD ISP-Only,0.447300,100.0,34.0000
+tg_isp,TRUEGUARD ISP-Only,0.447300,90.0,37.3333
+tg_isp,TRUEGUARD ISP-Only,0.447300,80.0,38.5000
+tg_isp,TRUEGUARD ISP-Only,0.447300,70.0,42.8571
+tg_isp,TRUEGUARD ISP-Only,0.447300,60.0,44.0000
+tg_isp,TRUEGUARD ISP-Only,0.447300,50.0,52.0000
+tg_isp,TRUEGUARD ISP-Only,0.447300,46.0,53.9130
+selfcheck_nli,SelfCheckGPT-NLI (M=10),0.465900,100.0,34.0000
+selfcheck_nli,SelfCheckGPT-NLI (M=10),0.465900,90.0,37.3333
+selfcheck_nli,SelfCheckGPT-NLI (M=10),0.465900,80.0,40.5000
+selfcheck_nli,SelfCheckGPT-NLI (M=10),0.465900,70.0,43.4286
+selfcheck_nli,SelfCheckGPT-NLI (M=10),0.465900,60.0,46.0000
+selfcheck_nli,SelfCheckGPT-NLI (M=10),0.465900,50.0,49.6000
+selfcheck_nli,SelfCheckGPT-NLI (M=10),0.465900,46.0,50.4348
+se_ln,Semantic Entropy (M=10),0.541100,100.0,34.0000
+se_ln,Semantic Entropy (M=10),0.541100,90.0,36.8889
+se_ln,Semantic Entropy (M=10),0.541100,80.0,39.0000
+se_ln,Semantic Entropy (M=10),0.541100,70.0,40.5714
+se_ln,Semantic Entropy (M=10),0.541100,60.0,42.0000
+se_ln,Semantic Entropy (M=10),0.541100,50.0,48.0000
+se_ln,Semantic Entropy (M=10),0.541100,46.0,49.5652
+entropy,Predictive Entropy,0.530900,100.0,34.0000
+entropy,Predictive Entropy,0.530900,90.0,35.1111
+entropy,Predictive Entropy,0.530900,80.0,36.0000
+entropy,Predictive Entropy,0.530900,70.0,40.0000
+entropy,Predictive Entropy,0.530900,60.0,43.3333
+entropy,Predictive Entropy,0.530900,50.0,46.4000
+entropy,Predictive Entropy,0.530900,46.0,45.2174
+nll,Length-Normalized NLL,0.684300,100.0,34.0000
+nll,Length-Normalized NLL,0.684300,90.0,33.3333
+nll,Length-Normalized NLL,0.684300,80.0,33.5000
+nll,Length-Normalized NLL,0.684300,70.0,31.4286
+nll,Length-Normalized NLL,0.684300,60.0,32.6667
+nll,Length-Normalized NLL,0.684300,50.0,32.8000
+nll,Length-Normalized NLL,0.684300,46.0,31.3043

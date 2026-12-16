@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net" agent="draw.io">
+  <diagram id="fig3-protocol" name="Figure 3 - Three-Track Protocol">
+    <mxGraphModel dx="1103" dy="563" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="420" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t1_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;Track 1: In-Domain&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Datasets 1–5 (Table II)&lt;br&gt;Teacher-forced (seed = 42)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="185" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;5-Fold GroupKFold Split&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Zero group overlap across folds&lt;br&gt;+ Pooled Source Model fit&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="225" x="235" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;4 CPU-Only Artifact Controls (Same Folds)&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;1D Length (LEN) | Answer-Text TF-IDF (no LLM)&lt;br&gt;Shuffled Labels | Length-Matched (|Δ&lt;i&gt;L&lt;/i&gt;| ≤ 2)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="315" x="490" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;In-Domain Evaluation&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Group-bootstrap 95% CIs (&lt;i&gt;B&lt;/i&gt; = 500)&lt;br&gt;Paired LM test vs. TF-IDF (&lt;i&gt;B&lt;/i&gt; = 1,000)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="250" x="835" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;Track 2: Domain Shift&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Datasets 6–9 (Table II)&lt;br&gt;Teacher-forced (unseen)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="185" x="20" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;Zero-Shot &amp;amp; Diagnostics&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Transfer Pooled Source Model&lt;br&gt;Equal-&lt;i&gt;N&lt;/i&gt; cosines (&lt;i&gt;N&lt;/i&gt; = 900) &amp;amp; EEM&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="225" x="235" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;Target-Only Refitting (60% Pool / 40% Test)&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Fresh target probes from scratch (zero weight transfer)&lt;br&gt;&lt;i&gt;K&lt;/i&gt; ∈ {50, 100, 250}, 10 seeds vs. SrcRecal, EEM, LEN, TF-IDF&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="315" x="490" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;Sample-Efficiency Eval.&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Group-disjoint 40% held-out split&lt;br&gt;Fixed-test 10-seed mean ± SD&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="250" x="835" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;Track 3: Closed-Book&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Dataset 10: TriviaQA&lt;br&gt;Greedy generation (alias EM)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="185" x="20" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;Disjoint Cal / Test Split&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;250 Calibration (fit &amp;amp; cutoffs)&lt;br&gt;250 Disjoint Test (zero label access)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="225" x="235" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;Supervision-Distinguished Baselines&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Supervised (250 cal): Target-Refitted TRUEGUARD&lt;br&gt;Label-Free Rank: Pooled ZS, SelfCheckGPT, SemEnt (&lt;i&gt;M&lt;/i&gt;=10), NLL&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="315" x="490" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=11;fontStyle=1" value="&lt;span&gt;Selective &amp;amp; Mitigation Audit&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Paired bootstrap (&lt;i&gt;B&lt;/i&gt; = 1,000) + Holm (6)&lt;br&gt;Pure Abstention vs. 3-Tier Controller&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="250" x="835" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontFamily=Times New Roman;fontSize=10.5;fontStyle=1" value="&lt;span&gt;Verification &amp;amp; Runtime:&lt;/span&gt; Zero-import metric audit (1.11×10&lt;sup&gt;−16&lt;/sup&gt;) &amp;nbsp;|&amp;nbsp; Colab NVIDIA T4 (16 GB, seed = 42) &amp;nbsp;|&amp;nbsp; Sequential latency (25 prompts × 24 tok, batch = 1)" vertex="1">
+          <mxGeometry height="36" width="1065" x="20" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="a1_1" edge="1" parent="1" source="t1_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;fontFamily=Times New Roman;fontStyle=1" target="t1_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1_2" edge="1" parent="1" source="t1_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;fontFamily=Times New Roman;fontStyle=1" target="t1_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1_3" edge="1" parent="1" source="t1_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;fontFamily=Times New Roman;fontStyle=1" target="t1_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2_1" edge="1" parent="1" source="t2_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;fontFamily=Times New Roman;fontStyle=1" target="t2_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2_2" edge="1" parent="1" source="t2_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;fontFamily=Times New Roman;fontStyle=1" target="t2_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2_3" edge="1" parent="1" source="t2_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;fontFamily=Times New Roman;fontStyle=1" target="t2_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3_1" edge="1" parent="1" source="t3_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;fontFamily=Times New Roman;fontStyle=1" target="t3_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3_2" edge="1" parent="1" source="t3_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;fontFamily=Times New Roman;fontStyle=1" target="t3_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3_3" edge="1" parent="1" source="t3_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=1;fontFamily=Times New Roman;fontStyle=1" target="t3_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

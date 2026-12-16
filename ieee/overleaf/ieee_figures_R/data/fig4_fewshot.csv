@@ -1,0 +1,61 @@
+dataset_key,dataset_label,K,method,mean_auroc,sd_auroc,zeroshot_auroc
+faithdial,FaithDial (Dialogue),50,Target-Only TRUEGUARD,0.698700,0.088100,0.492900
+faithdial,FaithDial (Dialogue),50,Answer TF-IDF (No LLM),0.581800,0.040600,0.492900
+faithdial,FaithDial (Dialogue),50,1D EEM Calibrated,0.747300,0.000000,0.492900
+faithdial,FaithDial (Dialogue),50,1D Length (LEN),0.672100,0.000000,0.492900
+faithdial,FaithDial (Dialogue),50,Source Risk Recalibrated,0.495700,0.006000,0.492900
+faithdial,FaithDial (Dialogue),100,Target-Only TRUEGUARD,0.789900,0.031300,0.492900
+faithdial,FaithDial (Dialogue),100,Answer TF-IDF (No LLM),0.614500,0.024900,0.492900
+faithdial,FaithDial (Dialogue),100,1D EEM Calibrated,0.747300,0.000000,0.492900
+faithdial,FaithDial (Dialogue),100,1D Length (LEN),0.672100,0.000000,0.492900
+faithdial,FaithDial (Dialogue),100,Source Risk Recalibrated,0.502900,0.006900,0.492900
+faithdial,FaithDial (Dialogue),250,Target-Only TRUEGUARD,0.823100,0.012100,0.492900
+faithdial,FaithDial (Dialogue),250,Answer TF-IDF (No LLM),0.661500,0.018700,0.492900
+faithdial,FaithDial (Dialogue),250,1D EEM Calibrated,0.747300,0.000000,0.492900
+faithdial,FaithDial (Dialogue),250,1D Length (LEN),0.672100,0.000000,0.492900
+faithdial,FaithDial (Dialogue),250,Source Risk Recalibrated,0.504300,0.006000,0.492900
+wikibio_gpt3,WikiBio-GPT3 (Biography),50,Target-Only TRUEGUARD,0.508800,0.056200,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),50,Answer TF-IDF (No LLM),0.532100,0.027400,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),50,1D EEM Calibrated,0.500000,0.023500,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),50,1D Length (LEN),0.490900,0.047000,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),50,Source Risk Recalibrated,0.497700,0.012100,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),100,Target-Only TRUEGUARD,0.493900,0.084000,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),100,Answer TF-IDF (No LLM),0.578500,0.039500,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),100,1D EEM Calibrated,0.504500,0.023100,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),100,1D Length (LEN),0.472700,0.038400,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),100,Source Risk Recalibrated,0.497700,0.012100,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),250,Target-Only TRUEGUARD,0.669800,0.038100,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),250,Answer TF-IDF (No LLM),0.610300,0.029000,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),250,1D EEM Calibrated,0.495500,0.023100,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),250,1D Length (LEN),0.490900,0.047000,0.488300
+wikibio_gpt3,WikiBio-GPT3 (Biography),250,Source Risk Recalibrated,0.502300,0.012100,0.488300
+fever,FEVER (Claim Verification),50,Target-Only TRUEGUARD,0.539400,0.048200,0.520500
+fever,FEVER (Claim Verification),50,Answer TF-IDF (No LLM),0.569900,0.018300,0.520500
+fever,FEVER (Claim Verification),50,1D EEM Calibrated,0.517600,0.042500,0.520500
+fever,FEVER (Claim Verification),50,1D Length (LEN),0.497700,0.011700,0.520500
+fever,FEVER (Claim Verification),50,Source Risk Recalibrated,0.512300,0.017300,0.520500
+fever,FEVER (Claim Verification),100,Target-Only TRUEGUARD,0.619500,0.039500,0.520500
+fever,FEVER (Claim Verification),100,Answer TF-IDF (No LLM),0.596600,0.022400,0.520500
+fever,FEVER (Claim Verification),100,1D EEM Calibrated,0.526400,0.037100,0.520500
+fever,FEVER (Claim Verification),100,1D Length (LEN),0.495500,0.011000,0.520500
+fever,FEVER (Claim Verification),100,Source Risk Recalibrated,0.500000,0.021600,0.520500
+fever,FEVER (Claim Verification),250,Target-Only TRUEGUARD,0.732500,0.013600,0.520500
+fever,FEVER (Claim Verification),250,Answer TF-IDF (No LLM),0.631500,0.010400,0.520500
+fever,FEVER (Claim Verification),250,1D EEM Calibrated,0.526400,0.037100,0.520500
+fever,FEVER (Claim Verification),250,1D Length (LEN),0.504500,0.011000,0.520500
+fever,FEVER (Claim Verification),250,Source Risk Recalibrated,0.500000,0.021600,0.520500
+xsum_factuality,XSum-Factuality (Summarization),50,Target-Only TRUEGUARD,0.540100,0.068600,0.459700
+xsum_factuality,XSum-Factuality (Summarization),50,Answer TF-IDF (No LLM),0.532900,0.045700,0.459700
+xsum_factuality,XSum-Factuality (Summarization),50,1D EEM Calibrated,0.608200,0.085500,0.459700
+xsum_factuality,XSum-Factuality (Summarization),50,1D Length (LEN),0.586700,0.121800,0.459700
+xsum_factuality,XSum-Factuality (Summarization),50,Source Risk Recalibrated,0.500000,0.042500,0.459700
+xsum_factuality,XSum-Factuality (Summarization),100,Target-Only TRUEGUARD,0.605800,0.043000,0.459700
+xsum_factuality,XSum-Factuality (Summarization),100,Answer TF-IDF (No LLM),0.533100,0.037000,0.459700
+xsum_factuality,XSum-Factuality (Summarization),100,1D EEM Calibrated,0.635200,0.000000,0.459700
+xsum_factuality,XSum-Factuality (Summarization),100,1D Length (LEN),0.644500,0.000000,0.459700
+xsum_factuality,XSum-Factuality (Summarization),100,Source Risk Recalibrated,0.524200,0.034000,0.459700
+xsum_factuality,XSum-Factuality (Summarization),250,Target-Only TRUEGUARD,0.645600,0.041000,0.459700
+xsum_factuality,XSum-Factuality (Summarization),250,Answer TF-IDF (No LLM),0.545600,0.032300,0.459700
+xsum_factuality,XSum-Factuality (Summarization),250,1D EEM Calibrated,0.635200,0.000000,0.459700
+xsum_factuality,XSum-Factuality (Summarization),250,1D Length (LEN),0.644500,0.000000,0.459700
+xsum_factuality,XSum-Factuality (Summarization),250,Source Risk Recalibrated,0.516100,0.038900,0.459700

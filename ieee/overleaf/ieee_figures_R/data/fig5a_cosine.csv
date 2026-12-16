@@ -1,0 +1,10 @@
+dataset_key,dataset_label,within_mean,within_sd,cross_mean,random_2048d_sd
+halueval_summarization,HaluEval-Summ,0.688800,0.013200,,0.022100
+halueval_qa,HaluEval-QA,0.435800,0.024600,,0.022100
+halueval_dialogue,HaluEval-Dial,0.392900,0.037900,,0.022100
+fever,FEVER,0.368000,0.021200,0.051000,0.022100
+truthful_qa,TruthfulQA,0.344000,0.026900,,0.022100
+faithdial,FaithDial,0.230000,0.020600,-0.030600,0.022100
+wikibio_gpt3,WikiBio,0.129000,0.022400,-0.004500,0.022100
+xsum_factuality,XSum,0.107300,0.027200,0.028000,0.022100
+halueval_general,HaluEval-Gen,0.050600,0.025200,,0.022100

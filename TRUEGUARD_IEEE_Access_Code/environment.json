@@ -1,0 +1,24 @@
+{
+  "project": "TRUEGUARD (IEEE Access)",
+  "pipeline_version": "TRUEGUARD_v2_IEEE_FINAL_2026_11",
+  "seed": 42,
+  "gpu_execution_environment": {
+    "platform": "Google Colaboratory",
+    "gpu": "NVIDIA Tesla T4 (15 GB VRAM)",
+    "foundation_model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "foundation_model_dtype": "torch.float16",
+    "foundation_model_attention": "eager",
+    "foundation_model_trainable_params": 0,
+    "external_nli_models": [
+      "potsawee/deberta-v3-large-mnli (float16, SelfCheckGPT-NLI)",
+      "microsoft/deberta-large-mnli (float32, Semantic Entropy)"
+    ],
+    "recorded_sklearn_version": "1.6.1",
+    "recorded_numpy_major": "2.x (numpy._core)"
+  },
+  "local_audit_and_plotting_environment": {
+    "os": "Windows",
+    "r_version": "4.6.2 (ggplot2, patchwork, scales, grid)",
+    "note": "GPU feature extraction and external NLI generation were executed on Colab T4 and saved as .npz/.json/.joblib; local CPU verification recalculates all reported metrics directly from raw .npz predictions and runs mathematical unit tests."
+  }
+}
